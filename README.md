@@ -50,11 +50,19 @@ Telegram (foto / PDF / texto / audio)
 
 ## Dashboard (Power BI)
 
-Capturas generadas con datos ficticios:
+Tablero de 3 páginas construido sobre la planilla (capturas con datos ficticios de demostración).
 
-| Distribución por propiedad | Servicios por monto | Resumen |
-|---|---|---|
-| ![Distribución](powerbi/capturas/distribucion.png) | ![Servicios](powerbi/capturas/servicios.png) | ![Resumen](powerbi/capturas/resumen.png) |
+**Resumen de gastos**: KPIs, gasto por mes, por propiedad, por categoría y por servicio.
+
+![Resumen de gastos](powerbi/capturas/resumen.png)
+
+**Evolución en el tiempo**: promedio móvil de 3 meses, tendencia por categoría y mapa de calor por servicio y mes.
+
+![Evolución en el tiempo](powerbi/capturas/evolucion.png)
+
+**Detalle de pagos**: tabla de pagos archivados filtrable por propiedad y categoría.
+
+![Detalle de pagos](powerbi/capturas/detalle.png)
 
 ## Seguridad y datos
 
