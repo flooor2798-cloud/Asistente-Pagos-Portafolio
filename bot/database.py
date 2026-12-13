@@ -689,6 +689,39 @@ class SheetsDatabase:
         resultado.sort(key=lambda par: par[0])
         return [gasto for _, gasto in resultado]
 
+    # ---------- [TAREA 3] Pendientes sin fecha de vencimiento ----------
+    @reintentar_red
+    def obtener_pendientes_sin_vencimiento(self, hoja: str = Hoja.MES_ACTUAL) -> list[dict]:
+        """Gastos por pagar SIN fecha de vencimiento legible. El aviso diario no los puede
+        incluir (no se sabe cuándo vencen) y quedarían olvidados: se recuerdan aparte.
+
+        Cada elemento: id, propiedad, servicio, monto y dias_cargado (días desde Fecha_Carga,
+        None si no se entiende). Ordenados del más viejo al más nuevo. Solo lee: sin lock."""
+        hoy = datetime.now(TZ).date()
+        resultado: list[tuple[date, dict]] = []
+
+        for fila in self._leer_filas_gasto(hoja):
+            if fila[COL_ESTADO] not in ESTADOS_POR_PAGAR:
+                continue
+            if _parsear_vencimiento(fila[COL_VENCIMIENTO]) is not None:
+                continue  # Tiene fecha: lo cubre el aviso diario
+            partes = str(fila[COL_FECHA_CARGA] or "").split()
+            cargado = _parsear_fecha_celda(partes[0]) if partes else None
+            resultado.append(
+                (
+                    cargado or hoy,
+                    {
+                        "id": fila[COL_ID],
+                        "propiedad": fila[COL_PROPIEDAD],
+                        "servicio": fila[COL_SERVICIO],
+                        "monto": fila[COL_MONTO],
+                        "dias_cargado": (hoy - cargado).days if cargado else None,
+                    },
+                )
+            )
+        resultado.sort(key=lambda par: par[0])
+        return [gasto for _, gasto in resultado]
+
     # ---------- [TARJETA 1A] Resumen mensual (solo lectura) ----------
     def obtener_resumen_mes(
         self, mes: date | str | None = None, hoja: str = Hoja.MES_ACTUAL

@@ -57,6 +57,10 @@ DIAS_AVISO = 3  # Se avisa de lo vencido, lo que vence hoy y lo que vence en los
 HORA_AVISO_VENCIMIENTOS = time(10, 0, tzinfo=TZ)  # Todos los días, hora de Argentina
 HORA_AVISO_GASTOS_FIJOS = time(11, 0, tzinfo=TZ)  # Un día por mes, hora de Argentina
 DIA_AVISO_GASTOS_FIJOS = 5
+# [TAREA 3] Recordatorio semanal de lo pendiente SIN fecha de vencimiento.
+# En python-telegram-bot ≥ 20 los días de run_daily van de 0 = domingo a 6 = sábado.
+DIA_AVISO_SIN_FECHA = 1  # Lunes
+HORA_AVISO_SIN_FECHA = time(10, 30, tzinfo=TZ)  # Después del aviso diario de las 10:00
 GASTOS_FIJOS: tuple[str, ...] = ("Farmacia", "Pilates")  # Gastos mensuales que no traen boleta
 # Si el bot estaba apagado a la hora del aviso, se manda igual si vuelve dentro de este margen.
 MARGEN_AVISO_SEGUNDOS = 60 * 60
@@ -208,6 +212,20 @@ def _linea_gasto(gasto: dict) -> str:
     )
 
 
+def _linea_sin_fecha(pago: dict) -> str:
+    """• Gas de Casa — $30.000 (anotado hace 12 días)"""
+    dias = pago.get("dias_cargado")
+    if dias is None:
+        cuando = "sin fecha de carga"
+    elif dias <= 0:
+        cuando = "anotado hoy"
+    elif dias == 1:
+        cuando = "anotado ayer"
+    else:
+        cuando = f"anotado hace {dias} días"
+    return f"• {pago['servicio']} de {pago['propiedad']} — {_formatear_monto(pago['monto'])} ({cuando})"
+
+
 def _linea_aviso(pago: dict) -> str:
     """• Luz de Casa — $45.200 (venció el 25/10, hace 4 días)"""
     fecha = date.fromisoformat(pago["vencimiento"])
@@ -302,6 +320,13 @@ class BotPagos:
             when=HORA_AVISO_GASTOS_FIJOS,
             day=DIA_AVISO_GASTOS_FIJOS,
             name="aviso_gastos_fijos",
+            job_kwargs=opciones,
+        )
+        cola.run_daily(
+            self._tarea_sin_vencimiento,
+            time=HORA_AVISO_SIN_FECHA,
+            days=(DIA_AVISO_SIN_FECHA,),
+            name="aviso_sin_vencimiento",
             job_kwargs=opciones,
         )
 
@@ -674,6 +699,32 @@ class BotPagos:
             logger.info("Aviso de vencimientos: no hay nada por vencer ni vencido.")
             return
         await self._enviar_a_chats(context, self._armar_aviso_vencimientos(pendientes))
+
+    async def _tarea_sin_vencimiento(self, context: ContextTypes.DEFAULT_TYPE) -> None:
+        """[TAREA 3] Una vez por semana: recuerda lo pendiente que no tiene fecha de
+        vencimiento. El aviso diario no lo puede incluir y, sin esto, quedaría olvidado."""
+        try:
+            pendientes = await asyncio.to_thread(
+                self._base_datos.obtener_pendientes_sin_vencimiento
+            )
+        except Exception:  # noqa: BLE001 - un corte de Google no debe tumbar el bot
+            logger.exception("No pude consultar los pendientes sin vencimiento")
+            return
+        if not pendientes:
+            logger.info("Aviso semanal: no hay pendientes sin fecha de vencimiento.")
+            return
+        await self._enviar_a_chats(context, self._armar_aviso_sin_vencimiento(pendientes))
+
+    @staticmethod
+    def _armar_aviso_sin_vencimiento(pendientes: list[dict]) -> str:
+        lineas = "\n".join(_linea_sin_fecha(p) for p in pendientes)
+        return (
+            "¡Hola! 👋 Estas cuentas están anotadas como pendientes, "
+            "pero no tienen fecha de vencimiento:\n"
+            f"{lineas}\n\n"
+            "Si ya las pagaron, mándenme el comprobante o díganme, por ejemplo, "
+            "«ya pagué la luz de la casa». Si saben cuándo vencen, díganme la fecha y la anoto. 👍"
+        )
 
     async def _tarea_gastos_fijos(self, context: ContextTypes.DEFAULT_TYPE) -> None:
         """Principio de mes: recuerda anotar los gastos fijos que no traen boleta."""

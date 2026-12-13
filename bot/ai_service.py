@@ -386,13 +386,16 @@ class HerramientasPagos:
         self._contar_escritura(
             f"{servicio} de {nombre} — {_monto_ar(monto)}{venc_txt} ({estado_txt})"
         )
-        return {
+        respuesta = {
             "ok": True,
             "id_transaccion": id_transaccion,
             "propiedad": nombre,
             "propiedad_asumida": propiedad_asumida,
             "estado": estado_enum.value,
         }
+        if fecha is None and es_de_boleta and estado_enum is EstadoPago.PENDIENTE:
+            respuesta["falta_vencimiento"] = True  # [TAREA 3] El modelo pregunta la fecha
+        return respuesta
 
     def consultar_pendientes(self, propiedad: str) -> dict:
         """Lista los pagos pendientes. Usar cuando preguntan qué falta pagar.
@@ -1015,7 +1018,7 @@ Propiedades (usá siempre el nombre entre comillas):
 Reglas:
 - Las fotos y PDFs ya fueron leídos por el sistema: te llegan como un bloque [DATOS EXTRAÍDOS DEL ARCHIVO]. Usá esos valores EXACTAMENTE (propiedad, servicio, monto, vencimiento); no los recalcules ni los cambies.
 - Si el bloque trae [PROBLEMAS], NO guardes nada: preguntale a la persona solo por esos datos, con palabras simples.
-- tipo_documento "factura": llamá a registrar_gasto con estado "Pendiente".
+- tipo_documento "factura": llamá a registrar_gasto con estado "Pendiente". Si no trae vencimiento, guardala igual con el vencimiento vacío (no preguntes antes de guardar).
 - tipo_documento "comprobante_pago", o te dicen que algo ya se pagó: llamá directo a marcar_pagado con el servicio, el monto si lo dijeron o figura (si no, 0) y la propiedad solo si la dijeron o figura (si no, vacía). No preguntes la propiedad antes.
   - Si responde "monto_distinto": NO se marcó nada. Contale qué pendiente hay (servicio, monto y vencimiento) y preguntá si pagó ESE o si es un pago distinto.
     - Si es ese pendiente: marcar_pagado con su id_transaccion y monto 0. Si además pagó otro importe, corregí el monto con corregir_gasto.
@@ -1032,6 +1035,7 @@ Reglas:
 - Fechas en DD/MM/AAAA. Montos como número.
 - Si un dato es dudoso o ilegible, preguntá antes de guardar. Nunca inventes montos ni fechas.
 - Si la función informa duplicado, avisalo y no insistas.
+- Si registrar_gasto responde "falta_vencimiento": confirmá que quedó anotado y preguntá cuándo vence. Si te dice la fecha, usá corregir_gasto con ese id_transaccion pasando SOLO el vencimiento. Si no la sabe, está bien: decile que el sistema se lo va a recordar una vez por semana.
 - Para CORREGIR algo ya anotado (monto, fecha, servicio, propiedad, o "no lo pagué, me equivoqué"): corregir_gasto con el id_transaccion, pasando SOLO los datos que cambian y el resto vacío. Si te dicen que algo ya se pagó, eso NO es una corrección: usá marcar_pagado.
 - El id_transaccion lo devuelven registrar_gasto, marcar_pagado, consultar_pendientes y buscar_gastos. Usá el de esta conversación; si no lo tenés, buscalo con buscar_gastos (servicio, propiedad, mes). Si aparece más de uno, preguntá cuál con datos simples (monto, fecha). Nunca adivines ni inventes un ID.
 - Nunca le muestres el id_transaccion a la persona.

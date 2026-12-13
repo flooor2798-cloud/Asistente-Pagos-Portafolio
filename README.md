@@ -52,11 +52,23 @@ Telegram (foto / PDF / texto / audio)
 
 Tablero de 3 páginas construido sobre la planilla (capturas con datos ficticios de demostración).
 
+### Cómo leer el dashboard
+
+Las 5 tarjetas de arriba se repiten en las tres páginas y responden a los filtros de **Propiedad** y **Categoría**:
+
+| Indicador | Qué muestra |
+|---|---|
+| **Total Gastado** | Suma de todos los pagos del período analizado |
+| **Promedio Mensual** | Cuánto se gasta en un mes típico (total dividido por la cantidad de meses) |
+| **Pendiente Hoy** | Lo que está registrado pero todavía no se pagó: la plata que falta desembolsar |
+| **Gasto Último Mes** | Total del mes más reciente |
+| **Variación Mensual %** | Cuánto subió o bajó el gasto del último mes respecto del anterior. Un valor negativo significa que se gastó menos |
+
 **Resumen de gastos**: KPIs, gasto por mes, por propiedad, por categoría y por servicio.
 
 ![Resumen de gastos](powerbi/capturas/resumen.png)
 
-**Evolución en el tiempo**: promedio móvil de 3 meses, tendencia por categoría y mapa de calor por servicio y mes.
+**Evolución en el tiempo**: promedio móvil de 3 meses, tendencia por categoría y mapa de calor por servicio y mes. El promedio móvil suaviza los picos de un mes puntual y deja ver la tendencia real. En el mapa de calor, cuanto más intenso el color, mayor el gasto de ese servicio en ese mes; sirve para detectar estacionalidad, como el gas más alto en invierno.
 
 ![Evolución en el tiempo](powerbi/capturas/evolucion.png)
 

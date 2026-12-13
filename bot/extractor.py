@@ -147,8 +147,9 @@ def validar(doc: DocumentoExtraido) -> ResultadoExtraccion:
             vencimiento = f"{fecha:{FORMATO_FECHA}}"
         except ValueError:
             problemas.append(f"la fecha '{doc.vencimiento}' no es válida")
-    elif doc.tipo_documento is TipoDocumento.FACTURA:
-        problemas.append("no encontré la fecha de vencimiento")
+    # [TAREA 3] Una factura SIN fecha ya no bloquea el guardado: antes se preguntaba sin
+    # guardar y, si nadie respondía, la boleta se perdía. Ahora se guarda, registrar_gasto
+    # avisa "falta_vencimiento" y el asistente pregunta la fecha.
 
     return ResultadoExtraccion(
         tipo_documento=doc.tipo_documento.value,
