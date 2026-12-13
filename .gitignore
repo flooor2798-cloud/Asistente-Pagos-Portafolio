@@ -1,0 +1,15 @@
+# Secretos y datos privados: nunca al repositorio
+.env
+credentials.json
+propiedades.json
+
+# Power BI: el .pbix guarda una copia de los datos
+*.pbix
+powerbi/**/.pbi/cache.abf
+powerbi/**/.pbi/localSettings.json
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/

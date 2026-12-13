@@ -1,0 +1,27 @@
+[
+  {
+    "nombre": "Casa Centro",
+    "direccion": "Av. Siempreviva 742",
+    "cuentas": { "Luz": "1000000001", "Gas": "20000-1", "Cable": "30001" },
+    "alias": ["casa", "casa centro", "siempreviva"]
+  },
+  {
+    "nombre": "Departamento Norte",
+    "direccion": "Calle Falsa 123",
+    "cuentas": { "Luz": "1000000002", "Gas": "20000-2" },
+    "alias": ["departamento", "depto", "depto norte", "calle falsa"]
+  },
+  {
+    "nombre": "Lote Sur",
+    "direccion": "Ruta 0 km 5",
+    "cuentas": { "Luz": "1000000003" },
+    "alias": ["lote", "terreno", "lote sur"]
+  },
+  {
+    "nombre": "Casa Vieja",
+    "direccion": "Pasaje Ficticio 9",
+    "cuentas": { "Luz": "1000000004" },
+    "alias": ["casa vieja"],
+    "activa": false
+  }
+]
