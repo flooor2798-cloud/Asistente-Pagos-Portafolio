@@ -97,6 +97,40 @@ TZ = ZoneInfo("America/Argentina/Buenos_Aires")
 SPREADSHEET_NAME = "Control_Gastos_Familiar"
 
 
+
+# ---------- [TAREA 4] Métricas de acceso a Sheets por mensaje ----------
+# Cada mensaje se procesa entero en un mismo hilo (asyncio.to_thread), así que un
+# contador por hilo mide exactamente las llamadas a Google de ESE mensaje.
+_metricas = threading.local()
+
+
+def iniciar_metricas() -> None:
+    """Pone en cero los contadores del hilo actual (al empezar a procesar un mensaje)."""
+    _metricas.datos = {"lecturas": 0, "seg_lecturas": 0.0, "escrituras": 0, "seg_escrituras": 0.0}
+
+
+def leer_metricas() -> dict:
+    """Contadores del hilo actual. Vacío si no se llamó a iniciar_metricas()."""
+    return dict(getattr(_metricas, "datos", {}))
+
+
+def _medido(tipo: str, funcion: Callable[P, T]) -> Callable[P, T]:
+    """Envuelve una llamada a Google y suma su duración a 'lecturas' o 'escrituras'."""
+
+    @functools.wraps(funcion)
+    def envuelta(*args: P.args, **kwargs: P.kwargs) -> T:
+        inicio = time.perf_counter()
+        try:
+            return funcion(*args, **kwargs)
+        finally:
+            datos = getattr(_metricas, "datos", None)
+            if datos is not None:
+                datos[tipo] += 1
+                datos[f"seg_{tipo}"] += time.perf_counter() - inicio
+
+    return envuelta
+
+
 class Hoja:
     """Nombres de las pestañas de la planilla."""
 
@@ -536,7 +570,7 @@ class SheetsDatabase:
                 logger.info("Gasto %s ya estaba guardado; no se reinserta.", gasto.id_transaccion)
                 return
             primer_intento = False
-            ws.append_row(
+            _medido("escrituras", ws.append_row)(
                 gasto.to_row(), value_input_option=ValueInputOption.raw, table_range="A1"
             )
 
@@ -578,7 +612,7 @@ class SheetsDatabase:
 
         @reintentar_red  # [MEJORA 1]
         def leer() -> list[list[str | int | float]]:
-            return ws.get_all_values(
+            return _medido("lecturas", ws.get_all_values)(
                 value_render_option=ValueRenderOption.unformatted,
                 date_time_render_option=DateTimeOption.formatted_string,
             )
@@ -1051,7 +1085,7 @@ class SheetsDatabase:
                 key=lambda c: _parsear_vencimiento(c[1][COL_VENCIMIENTO]) or date.max,
             )
             # Escribir los mismos valores es idempotente: se puede reintentar sin riesgo.
-            reintentar_red(ws.update)(
+            reintentar_red(_medido("escrituras", ws.update))(
                 range_name=f"G{n}:H{n}",
                 values=[[EstadoPago.PAGADO.value, url_comprobante or fila[COL_URL]]],
                 value_input_option=ValueInputOption.raw,
@@ -1155,7 +1189,7 @@ class SheetsDatabase:
                     numero, _ = self._ubicar_editable(id_transaccion)
                 primer_intento = False
                 # Escribir los mismos valores es idempotente: seguro de reintentar.
-                hoja.batch_update(
+                _medido("escrituras", hoja.batch_update)(
                     [
                         {"range": rowcol_to_a1(numero, columna + 1), "values": [[valor]]}
                         for columna, valor in sorted(a_escribir.items())
@@ -1245,7 +1279,10 @@ class SheetsDatabase:
     def _ids_archivados(self) -> set[str]:
         """IDs presentes en Registro_Historico (lee solo la columna A)."""
         historico = self._get_worksheet(Hoja.HISTORICO)
-        return {str(v).strip() for v in reintentar_red(historico.col_values)(COL_ID + 1)}
+        return {
+            str(v).strip()
+            for v in reintentar_red(_medido("lecturas", historico.col_values))(COL_ID + 1)
+        }
 
     def _verificar_duplicado(self, id_transaccion: str, fila: list, nueva: list) -> None:
         """GastoDuplicadoError si la corrección choca con otra boleta del mismo mes.

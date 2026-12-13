@@ -38,6 +38,8 @@ from database import (
     MontoDistintoError,
     PagoAmbiguoError,
     SheetsDatabase,
+    iniciar_metricas,
+    leer_metricas,
     _a_monto,  # Mismo criterio de montos que la planilla ("45.200", "45200,50"...)
 )
 from extractor import (
@@ -746,6 +748,7 @@ class AsistenteGemini:
         # [PARCHE 3] Ordenado del menos al más recientemente usado (LRU + TTL deslizante).
         self._sesiones: OrderedDict[int, _Sesion] = OrderedDict()
         self._lock_sesiones = threading.Lock()
+        self._local_metricas = threading.local()  # [TAREA 4] Por hilo = por mensaje
         self._ttl_sesion = ttl_sesion_segundos
         self._max_sesiones = max_sesiones
 
@@ -754,11 +757,43 @@ class AsistenteGemini:
     ) -> RespuestaAsistente:
         """Envía el mensaje (y el archivo, si hay) y devuelve la respuesta final, con los
         borrados que haya que confirmar. El SDK ejecuta las funciones que Gemini elija."""
+        inicio = time.perf_counter()
+        iniciar_metricas()  # [TAREA 4] Cuenta las llamadas a Sheets de este mensaje
+        try:
+            return self._procesar(chat_id, texto, adjunto, inicio)
+        finally:
+            self._registrar_metricas(inicio, adjunto)
+
+    def _registrar_metricas(self, inicio: float, adjunto: Adjunto | None) -> None:
+        """[TAREA 4] Una línea por mensaje: dónde se fue el tiempo (Sheets vs. Gemini)."""
+        total = time.perf_counter() - inicio
+        m = leer_metricas()
+        extraccion = getattr(self._local_metricas, "seg_extraccion", 0.0)
+        sheets = m.get("seg_lecturas", 0.0) + m.get("seg_escrituras", 0.0)
+        logger.info(
+            "Métricas: total %.1fs | tipo %s | extracción %.1fs | Sheets %d lecturas %.1fs + "
+            "%d escrituras %.1fs | Gemini y resto %.1fs",
+            total,
+            adjunto.mime_type if adjunto else "texto",
+            extraccion,
+            m.get("lecturas", 0),
+            m.get("seg_lecturas", 0.0),
+            m.get("escrituras", 0),
+            m.get("seg_escrituras", 0.0),
+            max(total - extraccion - sheets, 0.0),
+        )
+
+    def _procesar(
+        self, chat_id: int, texto: str, adjunto: Adjunto | None, inicio: float
+    ) -> RespuestaAsistente:
+        self._local_metricas.seg_extraccion = 0.0
         partes: list[types.Part] = []
         if adjunto and es_extraible(adjunto.mime_type):
             # Imagen/PDF: primero lectura estructurada + validación; el asistente
             # recibe solo los datos limpios, nunca la imagen.
+            t0 = time.perf_counter()
             resultados = self._extraer(adjunto)
+            self._local_metricas.seg_extraccion = time.perf_counter() - t0
             if not resultados:
                 return MSJ_NO_LEGIBLE
             bloque = self._texto_extraccion(resultados)
