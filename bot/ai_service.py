@@ -74,6 +74,13 @@ INTENTOS_POR_MODELO = 1
 TIMEOUT_CHAT_SEGUNDOS = 15
 TIMEOUT_EXTRACCION_SEGUNDOS = 20
 
+# [TAREA 4] Pausa de modelos que fallan. Las métricas mostraron que cada mensaje perdía
+# ~14 s esperando a un modelo que siempre daba 504 antes de pasar al respaldo. Ahora el
+# modelo que falla se saltea un rato y se vuelve a probar solo cuando la pausa termina.
+PAUSA_CUOTA_SEGUNDOS = 30 * 60  # 429: sin cuota (gratis = por día); no tiene sentido insistir
+PAUSA_TRANSITORIO_SEGUNDOS = 5 * 60  # 500/503/504 o sin respuesta: saturación pasajera
+PAUSA_NO_EXISTE_SEGUNDOS = 6 * 60 * 60  # 404: nombre de modelo mal o no habilitado
+
 # [PARCHE 3] Expiración de sesiones: sin esto self._sesiones crecía sin límite.
 SESION_TTL_SEGUNDOS = 30 * 60  # Inactividad tras la cual se descarta el historial
 MAX_SESIONES = 100  # Tope de chats en memoria (se descarta el menos usado)
@@ -749,6 +756,9 @@ class AsistenteGemini:
         self._sesiones: OrderedDict[int, _Sesion] = OrderedDict()
         self._lock_sesiones = threading.Lock()
         self._local_metricas = threading.local()  # [TAREA 4] Por hilo = por mensaje
+        # [TAREA 4] modelo -> momento (time.monotonic) hasta el que se saltea
+        self._pausados: dict[str, float] = {}
+        self._lock_pausas = threading.Lock()
         self._ttl_sesion = ttl_sesion_segundos
         self._max_sesiones = max_sesiones
 
@@ -889,7 +899,7 @@ class AsistenteGemini:
         self._herramientas.reiniciar_turno()
         codigos: list[int] = []
         inicio_total = time.monotonic()
-        for modelo in self._modelos:
+        for modelo in self._orden_modelos():
             inicio = time.monotonic()
             try:
                 respuesta = self._client.models.generate_content(
@@ -899,6 +909,7 @@ class AsistenteGemini:
                 if exc.code not in CODIGOS_CAMBIO_MODELO:
                     raise
                 codigos.append(exc.code)
+                self._pausar(modelo, exc.code)
                 logger.warning(
                     "%s respondió %s tras %.1fs (%s); probando el siguiente modelo.",
                     modelo, exc.code, time.monotonic() - inicio, str(exc.message)[:200],
@@ -910,6 +921,7 @@ class AsistenteGemini:
                 # Timeout o corte de red. No es APIError: sin esto
                 # salía como error genérico y el bot pedía reenviar algo ya guardado.
                 codigos.append(0)
+                self._pausar(modelo, 0)
                 logger.warning(
                     "%s sin respuesta tras %.1fs (%r); probando el siguiente modelo.",
                     modelo, time.monotonic() - inicio, exc,
@@ -917,6 +929,7 @@ class AsistenteGemini:
                 if self._herramientas.hubo_escrituras:
                     break
                 continue
+            self._despausar(modelo)
             total = time.monotonic() - inicio_total
             logger.info(
                 "Respuesta de %s en %.1fs (espera total %.1fs, %s modelo(s) probado(s))",
@@ -932,6 +945,39 @@ class AsistenteGemini:
             por_cuota=bool(codigos) and all(c == 429 for c in codigos),
             escrituras=self._herramientas.detalle_escrituras,
         )
+
+    # ---------- [TAREA 4] Pausa de modelos que fallan ----------
+    def _orden_modelos(self) -> list[str]:
+        """Modelos en el orden configurado, con los pausados al final (ordenados por cuál
+        se libera antes). Nunca se descarta ninguno: si todos están pausados igual se
+        prueban, así el bot no deja de responder por una pausa."""
+        ahora = time.monotonic()
+        with self._lock_pausas:
+            pausas = {m: hasta for m, hasta in self._pausados.items() if hasta > ahora}
+            self._pausados = pausas  # Limpia las pausas vencidas
+        disponibles = [m for m in self._modelos if m not in pausas]
+        salteados = sorted((m for m in self._modelos if m in pausas), key=pausas.__getitem__)
+        if salteados and disponibles:
+            logger.info(
+                "Salteo por ahora: %s",
+                ", ".join(f"{m} ({(pausas[m] - ahora) / 60:.0f} min)" for m in salteados),
+            )
+        return disponibles + salteados
+
+    def _pausar(self, modelo: str, codigo: int) -> None:
+        if codigo == 429:
+            segundos = PAUSA_CUOTA_SEGUNDOS
+        elif codigo == 404:
+            segundos = PAUSA_NO_EXISTE_SEGUNDOS
+        else:  # 500/503/504 o sin respuesta (0)
+            segundos = PAUSA_TRANSITORIO_SEGUNDOS
+        with self._lock_pausas:
+            self._pausados[modelo] = time.monotonic() + segundos
+        logger.info("%s pausado %d min (código %s).", modelo, segundos // 60, codigo)
+
+    def _despausar(self, modelo: str) -> None:
+        with self._lock_pausas:
+            self._pausados.pop(modelo, None)
 
     def verificar_modelos(self) -> None:
         """Al arrancar: prueba cada modelo en paralelo (rápido, sin reintentos) y descarta
