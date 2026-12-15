@@ -1,0 +1,613 @@
+ID_Transaccion,Fecha_Carga,Propiedad,Servicio/Gasto,Monto,Vencimiento,Estado,URL_Comprobante,Fecha_Cierre
+386b65a6a4,2023-12-01 16:12,Casa Centro,Gas,21022.49,2023-12-16,Pagado,https://example.com/comprobantes/386b65a6a4.pdf,2024-01-01 11:44
+4466b2bc5b,2023-12-02 11:52,Departamento Norte,Luz,33962.95,2023-12-07,Pagado,https://example.com/comprobantes/4466b2bc5b.pdf,2024-01-01 12:41
+831223b513,2023-12-02 21:21,Casa Centro,Gimnasio,27404.4,,Pagado,https://example.com/comprobantes/831223b513.pdf,2024-01-01 18:36
+c2fa5d3100,2023-12-03 09:46,Casa Vieja,Luz,12161.66,2023-12-15,Pagado,https://example.com/comprobantes/c2fa5d3100.pdf,2024-01-01 11:16
+293eabedcb,2023-12-03 17:40,Casa Centro,Municipal - Cuota 1,18660.77,2023-12-10,Pagado,https://example.com/comprobantes/293eabedcb.pdf,2024-01-01 12:43
+ca28f49481,2023-12-03 20:03,Departamento Norte,Agua,11020.96,2023-12-09,Pagado,,2024-01-01 16:33
+a27412b293,2023-12-03 21:14,Casa Centro,Agua,14368.16,2023-12-09,Pagado,,2024-01-01 20:59
+56ba6c34ab,2023-12-04 08:25,Casa Centro,Celulares,43456.26,,Pagado,,2024-01-01 11:27
+9605628059,2023-12-08 09:21,Casa Centro,FARMACIA,24029.22,,Pagado,https://example.com/comprobantes/9605628059.pdf,2024-01-01 09:14
+186142ea7d,2023-12-09 10:13,Casa Centro,Cable,"$ 23.628,55",2023-12-19,Pagado,https://example.com/comprobantes/186142ea7d.pdf,2024-01-01 16:34
+bdad3c2d6d,2023-12-09 11:14,Casa Centro,Luz,"$ 55.024,13",2023-12-16,Pagado,,2024-01-01 12:14
+de1b3dbd5c,2023-12-09 16:48,Lote Sur,Luz,6439.84,2023-12-16,Pagado,,2024-01-01 14:48
+e29e574f7a,2023-12-13 09:35,Casa Centro,Internet,"$ 24.974,06",2023-12-22,Pagado,,2024-01-01 12:49
+898fb5d27b,2023-12-15 10:16,Departamento Norte,Gas,13997.85,2023-12-22,Pagado,https://example.com/comprobantes/898fb5d27b.pdf,2024-01-01 12:08
+13ec5b227c,2023-12-15 11:55,Casa Centro,Seguro Auto,51.518,,Pagado,https://example.com/comprobantes/13ec5b227c.pdf,2024-01-01 17:53
+1830beb45f,2023-12-16 20:26,Casa Centro,Pilates,24863.36,,Pagado,https://example.com/comprobantes/1830beb45f.pdf,2024-01-01 20:03
+ed1ca35cfb,2023-12-17 08:38,Lote Sur,Municipal - Cuota 1,8390.79,2023-12-27,Pagado,https://example.com/comprobantes/ed1ca35cfb.pdf,2024-01-01 12:56
+e2ae849217,2023-12-18 21:00,Departamento Norte,Rentas - Cuota 1,30409.05,2024-01-02,Pagado,https://example.com/comprobantes/e2ae849217.pdf,2024-01-01 15:10
+33b09b2a5c,2023-12-20 14:13,Casa Vieja,Cable,16088.56,2024-01-02,Pagado,,2024-01-01 17:28
+42f86c2ca2,2024-01-01 09:56,Casa Centro,Celulares,43361.82,,Pagado,https://example.com/comprobantes/42f86c2ca2.pdf,2024-02-01 15:22
+db09e9db0a,2024-01-04 14:55,Casa Centro,Gimnasio,28654.07,,Pagado,https://example.com/comprobantes/db09e9db0a.pdf,2024-02-01 12:14
+6e25e97977,2024-01-05 16:02,Casa Vieja,Luz,11255.1,2024-01-15,Pagado,https://example.com/comprobantes/6e25e97977.pdf,2024-02-01 09:57
+dd475287aa,2024-01-07 14:21,Casa Centro,Pilates,23183.78,,Pagado,https://example.com/comprobantes/dd475287aa.pdf,2024-02-01 19:53
+11e1805081,2024-01-07 16:16,Departamento Norte,Luz,33000.65,2024-01-14,Pagado,,2024-02-01 20:19
+66dd59ba71,2024-01-08 10:26,Casa Centro,LUZ,68165.57,2024-01-20,Pagado,,2024-02-01 16:18
+dfe256a6dc,2024-01-08 18:06,Casa Vieja,Cable,15933.61,2024-01-18,Pagado,https://example.com/comprobantes/dfe256a6dc.pdf,2024-02-01 11:51
+faa319dcb4,2024-01-09 08:00,Lote Sur,Municipal - Cuota 2,9084.0,2024-01-19,Pagado,https://example.com/comprobantes/faa319dcb4.pdf,2024-02-01 09:07
+50750cab75,2024-01-09 14:08,Casa Centro,MUNICIPAL - CUOTA 2,17764.34,2024-01-24,Pagado,,2024-02-01 18:06
+82fbf6e16f,2024-01-11 14:38,Casa Centro,Seguro Auto,"$ 58.951,85",,Pagado,https://example.com/comprobantes/82fbf6e16f.pdf,2024-02-01 15:00
+ecbc8f7d29,2024-01-14 08:11,Casa Centro,Farmacia,28306.41,,Pagado,https://example.com/comprobantes/ecbc8f7d29.pdf,2024-02-01 12:17
+1aa9d3d7c7,2024-01-17 08:42,Departamento Norte,Gas,14670.52,2024-01-30,Pagado,,2024-02-01 17:09
+1482010c62,2024-01-17 21:33, casa centro  , cable  ,25014.15,,Pagado,,2024-02-01 15:07
+374bf50b52,2024-01-18 18:45,Casa Centro,Gas,21193.55,2024-01-30,Pagado,,2024-02-01 09:03
+6b14fcdd54,2024-01-19 11:37,Casa Centro,Internet,30119.23,,Pagado,,2024-02-01 19:45
+daa25d6b29,2024-01-20 11:45,Lote Sur,Luz,6359.15,2024-01-30,Pagado,https://example.com/comprobantes/daa25d6b29.pdf,2024-02-01 10:40
+c10a4e5b70,2024-02-03 20:41,Casa Centro,Farmacia,25809.61,,Pagado,https://example.com/comprobantes/c10a4e5b70.pdf,2024-03-05 12:08
+b3770c7798,2024-02-04 17:13,Casa Centro,Gimnasio,31352.09,,Pagado,https://example.com/comprobantes/b3770c7798.pdf,2024-03-05 20:07
+8a54b4a482,2024-02-05 19:13, departamento norte  ,Rentas - Cuota 2,31813.0,2024-02-11,Pagado,https://example.com/comprobantes/8a54b4a482.pdf,2024-03-05 18:44
+069424aed5,2024-02-06 12:06,Casa Centro,Pilates,27724.9,,Pagado,,2024-03-05 20:12
+9c79a28903,2024-02-07 10:01, casa centro  ,Agua,15161.84,2024-02-12,Pagado,,2024-03-05 12:45
+4dc5c14eb4,2024-02-08 09:44,Casa Centro,Celulares,40384.31,,Pagado,,2024-03-05 09:22
+63076e2bba,2024-02-08 15:14,Lote Sur,Municipal - Cuota 3,10022.71,2024-02-17,Pagado,https://example.com/comprobantes/63076e2bba.pdf,2024-03-05 16:58
+57a5c5650c,2024-02-12 09:32,Casa Centro,Seguro Auto,58162.81,,Pagado,https://example.com/comprobantes/57a5c5650c.pdf,2024-03-05 14:40
+d4f3821cfd,2024-02-15 13:21,Casa Vieja,Cable,16229.56,2024-02-26,Pagado,https://example.com/comprobantes/d4f3821cfd.pdf,2024-03-05 09:22
+8ce827a1b9,2024-02-15 17:52,Departamento Norte,Gas,16032.65,2024-02-28,Pagado,https://example.com/comprobantes/8ce827a1b9.pdf,2024-03-05 12:53
+e4016b6287,2024-02-16 14:15,Casa Centro,Municipal - Cuota 3,19653.91,2024-02-23,Pagado,,2024-03-05 11:51
+4bb27c4026,2024-02-17 12:42,Casa Centro,Gas,23828.38,2024-02-28,Pagado,https://example.com/comprobantes/4bb27c4026.pdf,2024-03-05 20:57
+1fd92c9227,2024-02-17 15:03,Departamento Norte,Luz,40369.3,2024-03-01,Pagado,https://example.com/comprobantes/1fd92c9227.pdf,2024-03-05 18:20
+b613d5f2f7,2024-02-17 15:40,Departamento Norte,Agua,11875.06,2024-02-25,Pagado,https://example.com/comprobantes/b613d5f2f7.pdf,2024-03-05 11:09
+8348a639d0,2024-02-17 15:50,Casa Centro,Internet,29363.27,2024-02-24,Pagado,,2024-03-05 12:43
+116e6981a3,2024-02-18 18:46,Casa Centro,Luz,69314.98,2024-03-04,Pagado,,2024-03-05 10:46
+494dcabfb7,2024-02-19 12:25,Casa Centro,Cable,23571.12,2024-03-03,Pagado,https://example.com/comprobantes/494dcabfb7.pdf,2024-03-05 16:28
+c04c71e0fe,2024-02-19 14:30,Lote Sur,Luz,6172.83,2024-02-24,Pagado,https://example.com/comprobantes/c04c71e0fe.pdf,2024-03-05 20:34
+06a9ba5a27,2024-02-20 16:01,Casa Vieja,Luz,11668.56,2024-03-02,Pagado,https://example.com/comprobantes/06a9ba5a27.pdf,2024-03-05 13:24
+0dafbb411a,2024-03-03 14:31,Lote Sur,Municipal - Cuota 4,9648.85,2024-03-09,Pagado,https://example.com/comprobantes/0dafbb411a.pdf,2024-04-04 12:07
+4d2defe193,2024-03-04 21:12,Departamento Norte,Gas,14422.15,2024-03-13,Pagado,https://example.com/comprobantes/4d2defe193.pdf,2024-04-04 17:18
+920323d342,2024-03-05 18:55,Lote Sur,Luz,7276.17,2024-03-17,Pagado,https://example.com/comprobantes/920323d342.pdf,2024-04-04 13:55
+2fb0ae8f08,2024-03-07 13:07,Departamento Norte,Luz,21894.14,2024-03-20,Pagado,https://example.com/comprobantes/2fb0ae8f08.pdf,2024-04-04 17:38
+3e7367c28d,2024-03-08 21:59,Casa Centro,Gas,21567.17,2024-03-14,Pagado,,2024-04-04 16:54
+91d3016989,2024-03-10 17:47,Casa Centro,Pilates,24551.16,,Pagado,,2024-04-04 15:17
+9d45241ea6,2024-03-14 10:46,Casa Centro,Luz,42618.53,2024-03-27,Pagado,,2024-04-04 20:37
+6185c7504b,2024-03-14 17:38,Casa Vieja,Luz,13072.78,2024-03-28,Pagado,https://example.com/comprobantes/6185c7504b.pdf,2024-04-04 13:36
+98e15ca666,2024-03-16 11:22,Casa Centro,CABLE,24940.86,2024-03-25,Pagado,,2024-04-04 10:15
+493b4206c5,2024-03-16 12:02,Casa Centro,Farmacia,29059.6,,Pagado,,2024-04-04 13:50
+0a9918ee46,2024-03-16 15:05,Casa Centro,Celulares,"$ 45.233,68",,Pagado,,2024-04-04 12:43
+b6a559e463,2024-03-16 16:48,Casa Centro,Internet,30355.83,2024-03-24,Pagado,https://example.com/comprobantes/b6a559e463.pdf,2024-04-04 20:15
+ff6cedd15d,2024-03-19 13:30,Casa Centro,Municipal - Cuota 4,18632.73,2024-04-01,Pagado,,2024-04-04 13:14
+c3ffe3fa49,2024-03-19 17:01,Casa Centro, seguro auto  ,63208.68,,Pagado,,2024-04-04 16:33
+32ef04e57d,2024-03-19 18:51,Casa Centro,Gimnasio,34188.57,,Pagado,https://example.com/comprobantes/32ef04e57d.pdf,2024-04-04 11:04
+a943bfd931,2024-03-20 19:06,Casa Vieja,Cable,17647.32,2024-03-28,Pagado,https://example.com/comprobantes/a943bfd931.pdf,2024-04-04 15:28
+300de051a6,2024-04-01 18:55,Casa Centro,Cable,26568.84,2024-04-14,Pagado,https://example.com/comprobantes/300de051a6.pdf,2024-05-04 09:13
+d57f2984f5,2024-04-02 17:47,Casa Centro,Pilates,24880.48,,Pagado,,2024-05-04 14:14
+ee7f95897c,2024-04-04 15:07,Casa Centro,Agua,15210.13,2024-04-19,Pagado,,2024-05-04 16:15
+a1f920264c,2024-04-05 12:28,Casa Centro,Internet,28414.47,2024-04-17,Pagado,,2024-05-04 17:26
+22e11b868d,2024-04-05 14:12,Casa Centro,Municipal - Cuota 5,19696.91,2024-04-19,Pagado,,2024-05-04 17:17
+549716108e,2024-04-05 15:02,Departamento Norte,Agua,13328.0,2024-04-12,Pagado,,2024-05-04 16:00
+17f8140102,2024-04-06 17:27,Casa Centro,Luz,45435.32,2024-04-21,Pagado,https://example.com/comprobantes/17f8140102.pdf,2024-05-04 11:21
+935be4bf51,2024-04-08 14:36,Casa Centro,GIMNASIO,33003.18,,Pagado,https://example.com/comprobantes/935be4bf51.pdf,2024-05-04 15:17
+7da8f1e091,2024-04-10 19:19,Departamento Norte,Luz,25840.72,2024-04-24,Pagado,,2024-05-04 17:24
+db3bcabf85,2024-04-11 21:12, departamento norte  ,Gas,15315.37,2024-04-19,Pagado,,2024-05-04 15:24
+f6a3917c99,2024-04-12 17:19,Casa Centro,Farmacia,26253.18,,Pagado,https://example.com/comprobantes/f6a3917c99.pdf,2024-05-04 15:54
+7119bad7ae,2024-04-14 09:48,Lote Sur,MUNICIPAL - CUOTA 5,10424.61,2024-04-29,Pagado,https://example.com/comprobantes/7119bad7ae.pdf,2024-05-04 09:18
+caae8a7813,2024-04-14 10:15,Casa Vieja,Luz,12870.8,2024-04-27,Pagado,https://example.com/comprobantes/caae8a7813.pdf,2024-05-04 19:15
+f8c8120a8e,2024-04-14 21:41,Departamento Norte,Rentas - Cuota 3,36893.45,2024-04-21,Pagado,https://example.com/comprobantes/f8c8120a8e.pdf,2024-05-04 14:54
+bb5d678bb1,2024-04-15 08:37,Casa Centro,Seguro Auto,55117.4,,Pagado,https://example.com/comprobantes/bb5d678bb1.pdf,2024-05-04 12:08
+098cd321b0,2024-04-16 12:42,Casa Centro,Gas,22770.46,2024-04-27,Pagado,https://example.com/comprobantes/098cd321b0.pdf,2024-05-04 15:55
+7cc268283e,2024-04-18 14:20,LOTE SUR, luz  ,7424.98,2024-05-03,Pagado,,2024-05-04 13:14
+4175a66981,2024-04-19 10:14,Casa Vieja,Cable,17652.77,2024-05-01,Pagado,,2024-05-04 17:10
+b8c16d83ed,2024-04-20 12:43,Casa Centro,Celulares,47626.87,,Pagado,,2024-05-04 19:41
+66d8e88ebb,2024-05-01 08:30,Casa Centro,Farmacia,30259.93,,Pagado,https://example.com/comprobantes/66d8e88ebb.pdf,2024-06-05 10:20
+2c040a3aae,2024-05-01 13:50,Casa Vieja,Luz,12289.21,2024-05-09,Pagado,https://example.com/comprobantes/2c040a3aae.pdf,2024-06-05 10:30
+a29fd34579,2024-05-03 10:17,Casa Centro,Gimnasio,34677.42,,Pagado,https://example.com/comprobantes/a29fd34579.pdf,2024-06-05 13:29
+acb966442a,2024-05-03 10:48,Casa Centro,Gas,21930.89,2024-05-11,Pagado,,2024-06-05 15:00
+95431d029f,2024-05-04 15:23,Casa Centro,Cable,25874.63,2024-05-19,Pagado,https://example.com/comprobantes/95431d029f.pdf,2024-06-05 16:01
+5ba5135ea0,2024-05-04 18:23,Departamento Norte,Gas,16965.76,2024-05-17,Pagado,https://example.com/comprobantes/5ba5135ea0.pdf,2024-06-05 16:05
+689d9b6231,2024-05-05 14:41,Departamento Norte,Luz,25325.78,2024-05-11,Pagado,,2024-06-05 16:15
+74d3d1bf0f,2024-05-08 14:21,Casa Centro,Celulares,47058.73,,Pagado,https://example.com/comprobantes/74d3d1bf0f.pdf,2024-06-05 13:23
+22899ca782,2024-05-10 15:07,Casa Centro,Municipal - Cuota 6,22183.0,2024-05-16,Pagado,https://example.com/comprobantes/22899ca782.pdf,2024-06-05 17:26
+fbdbc080fd,2024-05-11 20:09,Lote Sur,Municipal - Cuota 6,10935.57,,Pagado,https://example.com/comprobantes/fbdbc080fd.pdf,2024-06-05 19:55
+e941c8ca8c,2024-05-12 16:32,Casa Centro,Luz,46230.58,2024-05-21,Pagado,,2024-06-05 14:51
+f238b77c07,2024-05-12 16:37,Casa Vieja,Cable,17915.26,2024-05-18,Pagado,,2024-06-05 13:29
+1db3a7d0e0,2024-05-14 09:50,Casa Centro,Pilates,28316.61,,Pagado,,2024-06-05 12:27
+15d4ef00aa,2024-05-16 09:05,Casa Centro,Seguro Auto,67872.63,,Pagado,https://example.com/comprobantes/15d4ef00aa.pdf,2024-06-05 17:03
+a2102efde5,2024-05-18 13:58,Casa Centro,Internet,31278.41,2024-06-01,Pagado,,2024-06-05 11:02
+c9203c8c25,2024-05-20 08:03, lote sur  ,Luz,7593.56,2024-05-30,Pagado,https://example.com/comprobantes/c9203c8c25.pdf,2024-06-05 12:52
+50dcb33df3,2024-06-02 14:01,Departamento Norte,Agua,12494.02,2024-06-14,Pagado,https://example.com/comprobantes/50dcb33df3.pdf,2024-07-05 10:25
+7c6c8c3b6a,2024-06-02 18:05,Casa Centro,Municipal - Cuota 7,21936.72,2024-06-11,Pagado,,2024-07-05 14:27
+6281cf3252,2024-06-03 17:38,Casa Centro,Farmacia,28868.02,,Pagado,https://example.com/comprobantes/6281cf3252.pdf,2024-07-05 16:58
+397b70c3b8,2024-06-04 17:32,Casa Centro,Gas,51568.12,2024-06-12,Pagado,,2024-07-05 13:36
+9a2c6a6e9a,2024-06-05 11:06,Lote Sur, municipal - cuota 7  ,10911.88,2024-06-12,Pagado,https://example.com/comprobantes/9a2c6a6e9a.pdf,2024-07-05 19:31
+70b526b22d,2024-06-06 08:15,Casa Centro,Pilates,26582.08,,Pagado,,2024-07-05 13:24
+8079c2d2e4,2024-06-07 13:38, casa centro  ,Gimnasio,36946.55,,Pagado,https://example.com/comprobantes/8079c2d2e4.pdf,2024-07-05 14:45
+9024ac2130,2024-06-10 13:22, casa centro  ,Internet,32581.09,2024-06-15,Pagado,,2024-07-05 10:47
+132b0abedd,2024-06-10 19:21,Lote Sur,Luz,6902.77,2024-06-18,Pagado,https://example.com/comprobantes/132b0abedd.pdf,2024-07-05 14:22
+212cfa55b0,2024-06-11 09:00,Departamento Norte,Gas,33972.06,2024-06-23,Pagado,https://example.com/comprobantes/212cfa55b0.pdf,2024-07-05 14:04
+ebb08a4895,2024-06-11 10:51,Departamento Norte,Rentas - Cuota 4,33553.97,2024-06-25,Pagado,https://example.com/comprobantes/ebb08a4895.pdf,2024-07-05 15:33
+ca0d67d38e,2024-06-11 18:38,Casa Centro,Celulares,47818.41,,Pagado,,2024-07-05 15:18
+b84fc77768,2024-06-13 14:29,Casa Centro,Agua,17501.45,2024-06-23,Pagado,https://example.com/comprobantes/b84fc77768.pdf,2024-07-05 11:10
+8ea487eeab,2024-06-14 21:35,Casa Centro,Cable,26308.3,2024-06-28,Pagado,https://example.com/comprobantes/8ea487eeab.pdf,2024-07-05 11:17
+0e97674900,2024-06-16 15:40, casa vieja  ,Cable,"$ 18.331,55",2024-06-25,Pagado,https://example.com/comprobantes/0e97674900.pdf,2024-07-05 14:53
+aadfa4bb9f,2024-06-18 13:42,Casa Centro,Luz,57.711,2024-06-24,Pagado,,2024-07-05 13:38
+653873e57f,2024-06-19 15:33, departamento norte  ,Luz,28233.31,2024-07-04,Pagado,,2024-07-05 11:48
+90e1cde87f,2024-06-19 20:37,Casa Vieja,Luz,13815.99,2024-07-01,Pagado,,2024-07-05 14:09
+14555736f8,2024-06-20 21:09,Casa Centro,Seguro Auto,60619.44,,Pagado,https://example.com/comprobantes/14555736f8.pdf,2024-07-05 20:42
+14fe9936a3,2024-07-02 14:32,LOTE SUR,Luz,6995.02,2024-07-12,Pagado,https://example.com/comprobantes/14fe9936a3.pdf,2024-08-04 19:21
+d054170a17,2024-07-03 12:35,Casa Centro,Luz,50181.6,2024-07-14,Pagado,https://example.com/comprobantes/d054170a17.pdf,2024-08-04 17:05
+f411536e99,2024-07-03 16:23,Casa Centro,Farmacia,28973.07,,Pagado,https://example.com/comprobantes/f411536e99.pdf,2024-08-04 15:55
+25836b15c7,2024-07-03 20:10,Departamento Norte,Gas,33863.3,2024-07-12,Pagado,,2024-08-04 14:59
+86e238fe93,2024-07-04 16:49,Casa Centro,Cable,26115.89,2024-07-17,Pagado,https://example.com/comprobantes/86e238fe93.pdf,2024-08-04 15:09
+c22387eaf6,2024-07-05 08:18,Lote Sur,MUNICIPAL - CUOTA 8,11.322,2024-07-17,Pagado,,2024-08-04 13:13
+f1c6b469ef,2024-07-05 09:45,Casa Centro, celulares  ,51240.18,,Pagado,https://example.com/comprobantes/f1c6b469ef.pdf,2024-08-04 09:20
+0d400035f0,2024-07-06 21:12,Departamento Norte,Luz,31553.65,2024-07-20,Pagado,,2024-08-04 17:54
+8b5a304528,2024-07-11 10:02,Casa Centro,Pilates,30203.93,,Pagado,https://example.com/comprobantes/8b5a304528.pdf,2024-08-04 20:30
+04bf5023f4,2024-07-13 13:16, casa centro  ,Gimnasio,35447.57,,Pagado,https://example.com/comprobantes/04bf5023f4.pdf,2024-08-04 10:49
+f32e25b5ee,2024-07-14 16:23,Casa Centro,Gas,56521.14,2024-07-19,Pagado,https://example.com/comprobantes/f32e25b5ee.pdf,2024-08-04 11:09
+3d93364f7e,2024-07-16 17:34,Casa Vieja,CABLE,17355.98,2024-07-21,Pagado,,2024-08-04 18:26
+798b040f49,2024-07-17 14:52,Casa Centro,Seguro Auto,71044.28,,Pagado,https://example.com/comprobantes/798b040f49.pdf,2024-08-04 09:55
+5e31ab0b56,2024-07-18 11:19,Casa Centro,Municipal - Cuota 8,21177.79,2024-07-30,Pagado,,2024-08-04 15:32
+49c6b33fe6,2024-07-18 19:38,Casa Vieja,Luz,15219.83,2024-07-31,Pagado,https://example.com/comprobantes/49c6b33fe6.pdf,2024-08-04 18:29
+690b2f6d5c,2024-07-20 20:57,Casa Centro,Internet,29926.51,2024-07-27,Pagado,https://example.com/comprobantes/690b2f6d5c.pdf,2024-08-04 20:50
+84f0df1684,2024-08-06 10:20,Lote Sur,Municipal - Cuota 9,10204.65,2024-08-14,Pagado,,2024-09-03 17:17
+deba108217,2024-08-06 19:28,Casa Centro,Cable,30514.63,2024-08-16,Pagado,,2024-09-03 09:04
+5c06ba8cd3,2024-08-07 20:08,Departamento Norte,Agua,12663.27,2024-08-15,Pagado,https://example.com/comprobantes/5c06ba8cd3.pdf,2024-09-03 18:56
+847fc15858,2024-08-09 11:07,Casa Centro,Municipal - Cuota 9,21484.0,2024-08-14,Pagado,https://example.com/comprobantes/847fc15858.pdf,2024-09-03 16:13
+68c4e7f7dd,2024-08-10 14:45, departamento norte  ,Rentas - Cuota 5,35762.29,2024-08-22,Pagado,,2024-09-03 16:29
+972b2bb8e9,2024-08-10 17:34,Casa Vieja,Luz,13524.77,2024-08-16,Pagado,,2024-09-03 18:21
+da22bf18f5,2024-08-10 19:58,Departamento Norte,Luz,35359.04,2024-08-22,Pagado,https://example.com/comprobantes/da22bf18f5.pdf,2024-09-03 19:54
+c42e9522d6,2024-08-12 10:56,Lote Sur,Luz,8.205,2024-08-25,Pagado,,2024-09-03 10:33
+73add702c9,2024-08-12 14:36,Casa Centro,Agua,18806.64,2024-08-17,Pagado,,2024-09-03 17:23
+f4e506f670,2024-08-12 14:56,Casa Centro,Luz,53039.19,2024-08-23,Pagado,https://example.com/comprobantes/f4e506f670.pdf,2024-09-03 17:17
+511b2ededb,2024-08-12 16:35,Casa Centro,Pilates,28210.69,,Pagado,https://example.com/comprobantes/511b2ededb.pdf,2024-09-03 09:18
+4ce42e5037,2024-08-12 19:04,Departamento Norte,Gas,41178.73,2024-08-25,Pagado,,2024-09-03 14:32
+2407f8d4f0,2024-08-13 13:32,Casa Centro,Internet,34023.16,2024-08-28,Pagado,,2024-09-03 12:49
+8b2e326567,2024-08-14 09:27,Casa Centro,Gas,59680.55,2024-08-28,Pagado,https://example.com/comprobantes/8b2e326567.pdf,2024-09-03 16:38
+3476e5ae78,2024-08-15 14:30,Casa Centro,Gimnasio,33334.87,,Pagado,https://example.com/comprobantes/3476e5ae78.pdf,2024-09-03 14:25
+4ee10b1a47,2024-08-17 15:31,Casa Centro,Seguro Auto,62446.52,,Pagado,https://example.com/comprobantes/4ee10b1a47.pdf,2024-09-03 12:13
+4df4e7069a,2024-08-18 12:41,Casa Centro,Farmacia,28702.51,,Pagado,https://example.com/comprobantes/4df4e7069a.pdf,2024-09-03 10:44
+a4f2d3f761,2024-08-19 08:52,Casa Vieja,Cable,20829.93,2024-08-24,Pagado,,2024-09-03 18:40
+ddf6729464,2024-08-20 14:15,Casa Centro,Celulares,55731.25,,Pagado,,2024-09-03 12:48
+aca77d95f1,2024-09-02 12:31,Casa Centro,Luz,46060.57,2024-09-16,Pagado,https://example.com/comprobantes/aca77d95f1.pdf,2024-10-05 13:46
+883b72c86d,2024-09-03 18:36,Casa Centro,SEGURO AUTO,70691.73,,Pagado,,2024-10-05 15:56
+6926c432f6,2024-09-04 11:01,Lote Sur,Luz,7357.1,2024-09-16,Pagado,,2024-10-05 20:46
+f449a22441,2024-09-05 12:02,Casa Centro,Farmacia,31464.73,,Pagado,,2024-10-05 16:13
+7aa987b218,2024-09-05 16:13,Lote Sur,Municipal - Cuota 10,10255.8,2024-09-18,Pagado,https://example.com/comprobantes/7aa987b218.pdf,2024-10-05 14:34
+e1ef5e4376,2024-09-06 14:41,Casa Centro,Celulares,57465.74,,Pagado,,2024-10-05 14:18
+190d700ea4,2024-09-08 18:14,Casa Centro,Pilates,33751.67,,Pagado,https://example.com/comprobantes/190d700ea4.pdf,2024-10-05 09:35
+8e476cf68c,2024-09-09 17:30,Casa Vieja,Luz,14549.61,2024-09-17,Pagado,https://example.com/comprobantes/8e476cf68c.pdf,2024-10-05 20:13
+974c9a9f24,2024-09-11 10:25,Casa Centro,Municipal - Cuota 10,24418.93,2024-09-25,Pagado,https://example.com/comprobantes/974c9a9f24.pdf,2024-10-05 13:30
+4e956d80e4,2024-09-12 13:43,Departamento Norte,Luz,"$ 29.210,02",2024-09-18,Pagado,,2024-10-05 16:16
+318fd33afc,2024-09-13 13:02,Casa Centro,Gas,25522.1,,Pagado,https://example.com/comprobantes/318fd33afc.pdf,2024-10-05 17:17
+55b6adf48b,2024-09-13 16:02,Casa Centro,Internet,34410.3,,Pagado,,2024-10-05 11:20
+cbef3a6f27,2024-09-16 13:30,Casa Vieja,Cable,20742.07,2024-09-26,Pagado,,2024-10-05 15:52
+b28fe069b6,2024-09-18 12:59,Casa Centro,Gimnasio,35233.43,,Pagado,https://example.com/comprobantes/b28fe069b6.pdf,2024-10-05 09:42
+862ba6adb3,2024-09-19 17:14,Departamento Norte,Gas,19117.34,2024-09-24,Pagado,,2024-10-05 19:15
+6418c01e2b,2024-09-20 18:39,Casa Centro,Cable,31922.8,2024-09-26,Pagado,https://example.com/comprobantes/6418c01e2b.pdf,2024-10-05 11:12
+4afe54ee4b,2024-10-02 10:32,Casa Centro,Gimnasio,41196.17,,Pagado,https://example.com/comprobantes/4afe54ee4b.pdf,2024-11-02 19:52
+05b928e23f,2024-10-02 16:29,Departamento Norte,Rentas - Cuota 6,40608.78,2024-10-17,Pagado,https://example.com/comprobantes/05b928e23f.pdf,2024-11-02 09:27
+f6bfbeac7a,2024-10-02 21:25,Casa Centro,LUZ,52864.69,2024-10-14,Pagado,,2024-11-02 18:06
+0878d9a88a,2024-10-03 16:03,Lote Sur,Luz,8061.83,2024-10-09,Pagado,https://example.com/comprobantes/0878d9a88a.pdf,2024-11-02 20:41
+6ba902b73f,2024-10-05 12:12,Casa Vieja,Cable,20320.06,,Pagado,,2024-11-02 10:06
+4cfa7e5d94,2024-10-05 19:14,Casa Vieja,Luz,15032.47,2024-10-10,Pagado,https://example.com/comprobantes/4cfa7e5d94.pdf,2024-11-02 12:15
+4202ed73ce,2024-10-09 13:19,Casa Centro, agua  ,18996.72,2024-10-23,Pagado,,2024-11-02 13:10
+388570b59f,2024-10-10 10:42,Casa Centro,Pilates,30854.29,,Pagado,https://example.com/comprobantes/388570b59f.pdf,2024-11-02 20:58
+89c12169db,2024-10-10 14:11,Casa Centro,Seguro Auto,69112.85,,Pagado,https://example.com/comprobantes/89c12169db.pdf,2024-11-02 16:58
+e37e710b55,2024-10-11 12:29,Casa Centro,Gas,29185.3,2024-10-26,Pagado,,2024-11-02 10:21
+f6aec76a82,2024-10-12 14:28,Lote Sur,Municipal - Cuota 11,12589.39,2024-10-23,Pagado,,2024-11-02 11:34
+2f186b2880,2024-10-14 16:20,Casa Centro,Internet,"$ 33.908,99",2024-10-20,Pagado,,2024-11-02 15:15
+f80c00988a,2024-10-14 16:31,Casa Centro,Celulares,50270.35,,Pagado,https://example.com/comprobantes/f80c00988a.pdf,2024-11-02 20:26
+dfb40a9181,2024-10-15 17:43,Casa Centro,Farmacia,33907.53,,Pagado,https://example.com/comprobantes/dfb40a9181.pdf,2024-11-02 12:48
+ca564cfbd2,2024-10-15 18:16,Casa Centro,Cable,28648.26,,Pagado,https://example.com/comprobantes/ca564cfbd2.pdf,2024-11-02 19:57
+7d95492a82,2024-10-17 15:07,Departamento Norte,Agua,13596.88,2024-11-01,Pagado,https://example.com/comprobantes/7d95492a82.pdf,2024-11-02 17:26
+1c906d5c8c,2024-10-17 15:33,Departamento Norte,Gas,18951.19,2024-10-27,Pagado,https://example.com/comprobantes/1c906d5c8c.pdf,2024-11-02 11:10
+eaa38295d3,2024-10-17 19:49,Casa Centro,Municipal - Cuota 11,22605.65,2024-10-26,Pagado,,2024-11-02 16:09
+89c1e1b94a,2024-10-20 13:26,Departamento Norte,Luz,27908.28,2024-11-02,Pagado,,2024-11-02 18:55
+df0a1fc9df,2024-11-02 12:24,Casa Centro,Gas,29369.1,2024-11-17,Pagado,https://example.com/comprobantes/df0a1fc9df.pdf,2024-12-01 12:30
+3d905f9096,2024-11-03 12:10,Casa Centro,Seguro Auto,70696.88,,Pagado,https://example.com/comprobantes/3d905f9096.pdf,2024-12-01 15:48
+5ad0b1e3eb,2024-11-05 11:12,Casa Vieja,Cable,19298.44,2024-11-19,Pagado,https://example.com/comprobantes/5ad0b1e3eb.pdf,2024-12-01 18:15
+d9d3fbe043,2024-11-08 12:43,Casa Centro,Farmacia,"$ 37.459,04",,Pagado,https://example.com/comprobantes/d9d3fbe043.pdf,2024-12-01 15:24
+f630a5648e,2024-11-11 12:58,Casa Centro,Cable,29656.66,2024-11-16,Pagado,,2024-12-01 20:38
+7761730c48,2024-11-13 11:35,Casa Centro,Internet,36870.09,2024-11-23,Pagado,https://example.com/comprobantes/7761730c48.pdf,2024-12-01 16:29
+3441476506,2024-11-14 16:33, casa centro  ,Luz,50481.4,2024-11-21,Pagado,https://example.com/comprobantes/3441476506.pdf,2024-12-01 17:46
+b3026b5383,2024-11-16 08:40,Casa Centro,Gimnasio,38395.61,,Pagado,https://example.com/comprobantes/b3026b5383.pdf,2024-12-01 18:54
+cbbb96f602,2024-11-16 19:41,Departamento Norte,Gas,17477.67,2024-11-28,Pagado,https://example.com/comprobantes/cbbb96f602.pdf,2024-12-01 17:41
+505ee68495,2024-11-16 20:53,Casa Centro,Municipal - Cuota 12,21721.58,2024-11-26,Pagado,https://example.com/comprobantes/505ee68495.pdf,2024-12-01 13:35
+e6361f6d90,2024-11-17 08:14,Casa Centro,Pilates,"$ 35.910,76",,Pagado,,2024-12-01 10:43
+0cab102c9b,2024-11-17 08:53,Lote Sur,Luz,9308.48,2024-11-23,Pagado,,2024-12-01 20:09
+efaab07015,2024-11-17 15:23,Lote Sur,Municipal - Cuota 12,"$ 10.649,49",2024-11-22,Pagado,,2024-12-01 17:26
+800463750e,2024-11-17 19:17,Casa Vieja,Luz,14207.85,2024-11-30,Pagado,,2024-12-01 10:58
+2d086c405f,2024-11-18 17:42,Casa Centro,Celulares,59798.23,,Pagado,,2024-12-01 20:52
+3a54720d2d,2024-11-19 19:26,Departamento Norte,Luz,31375.84,2024-11-28,Pagado,https://example.com/comprobantes/3a54720d2d.pdf,2024-12-01 19:21
+6a4ba17233,2024-12-01 15:06,Casa Centro,Farmacia,32524.62,,Pagado,,2025-01-02 14:19
+1ba5e15b55,2024-12-01 21:21,Casa Centro,Pilates,35039.59,,Pagado,,2025-01-02 11:35
+a2c8ad0899,2024-12-03 09:17,Casa Centro,Cable,34201.42,2024-12-10,Pagado,https://example.com/comprobantes/a2c8ad0899.pdf,2025-01-02 13:28
+3b6fe5040b,2024-12-03 16:47,Casa Centro,Luz,86520.0,,Pagado,,2025-01-02 15:49
+636df72cd3,2024-12-07 15:37,Casa Centro,Seguro Auto,75656.96,,Pagado,https://example.com/comprobantes/636df72cd3.pdf,2025-01-02 10:36
+79592a3549,2024-12-07 16:30,Casa Centro,Gimnasio,39.080,,Pagado,https://example.com/comprobantes/79592a3549.pdf,2025-01-02 09:51
+75320f72c0,2024-12-08 19:40,Departamento Norte,Luz,44989.18,2024-12-20,Pagado,https://example.com/comprobantes/75320f72c0.pdf,2025-01-02 18:24
+8e72e76b51,2024-12-09 09:08,Casa Centro,INTERNET,35294.66,2024-12-15,Pagado,https://example.com/comprobantes/8e72e76b51.pdf,2025-01-02 10:38
+93b00ac64c,2024-12-09 11:32,Casa Vieja,Cable,19411.79,2024-12-22,Pagado,https://example.com/comprobantes/93b00ac64c.pdf,2025-01-02 20:32
+f08d93e14a,2024-12-09 20:28,Casa Centro,Gas,27261.95,2024-12-21,Pagado,https://example.com/comprobantes/f08d93e14a.pdf,2025-01-02 18:18
+a6dc08bf29,2024-12-11 15:21,Departamento Norte,Gas,19973.5,2024-12-22,Pagado,,2025-01-02 12:30
+c76346d4ef,2024-12-11 21:24,Casa Centro,Agua,20568.91,2024-12-16,Pagado,https://example.com/comprobantes/c76346d4ef.pdf,2025-01-02 18:33
+a5fbcdbf5e,2024-12-12 10:41,Casa Vieja,Luz,17006.78,,Pagado,,2025-01-02 15:06
+257e3d5ee4,2024-12-13 10:08,Casa Centro,Municipal - Cuota 1,22608.25,2024-12-22,Pagado,https://example.com/comprobantes/257e3d5ee4.pdf,2025-01-02 10:23
+c8936cd31c,2024-12-13 13:18,Departamento Norte,Agua,14243.99,2024-12-28,Pagado,https://example.com/comprobantes/c8936cd31c.pdf,2025-01-02 10:59
+403df51967,2024-12-14 18:31,Lote Sur,Luz,9.299,2024-12-21,Pagado,,2025-01-02 18:30
+cc3b5ae288,2024-12-18 14:29,Casa Centro,Celulares,52645.86,,Pagado,https://example.com/comprobantes/cc3b5ae288.pdf,2025-01-02 09:47
+f7ca6caf9b,2024-12-18 16:59,Lote Sur,Municipal - Cuota 1,12303.1,2024-12-29,Pagado,https://example.com/comprobantes/f7ca6caf9b.pdf,2025-01-02 10:06
+f306e3f949,2024-12-19 16:11,Departamento Norte,Rentas - Cuota 1,43586.02,2025-01-03,Pagado,,2025-01-02 20:04
+70164484a0,2025-01-02 15:16,Lote Sur,Luz,8507.88,2025-01-12,Pagado,,2025-02-01 20:37
+acd051267f,2025-01-04 13:22,Casa Centro,Gas,28326.59,2025-01-16,Pagado,,2025-02-01 11:20
+502fe5b140,2025-01-06 16:10,Casa Centro,Internet,38659.71,2025-01-18,Pagado,,2025-02-01 16:08
+73600b4b35,2025-01-09 18:26,Casa Centro,Farmacia,33276.28,,Pagado,https://example.com/comprobantes/73600b4b35.pdf,2025-02-01 20:17
+3f21f8072d,2025-01-09 21:41,Casa Vieja,Cable,20112.08,2025-01-16,Pagado,https://example.com/comprobantes/3f21f8072d.pdf,2025-02-01 15:31
+c72b0fbe44,2025-01-10 08:17,Departamento Norte,Luz,51057.07,2025-01-18,Pagado,https://example.com/comprobantes/c72b0fbe44.pdf,2025-02-01 10:36
+6382c56b21,2025-01-10 09:11,Casa Centro,Cable,30555.71,2025-01-20,Pagado,https://example.com/comprobantes/6382c56b21.pdf,2025-02-01 19:34
+fc83b0b35c,2025-01-10 12:36,Casa Vieja,Luz,15444.98,2025-01-19,Pagado,,2025-02-01 15:58
+9453c93ae7,2025-01-12 15:31,Casa Centro,Gimnasio,42965.74,,Pagado,https://example.com/comprobantes/9453c93ae7.pdf,2025-02-01 16:40
+88cbb18c79,2025-01-12 21:04,Casa Centro,Pilates,35594.15,,Pagado,https://example.com/comprobantes/88cbb18c79.pdf,2025-02-01 14:53
+7daf4847f0,2025-01-13 16:32,Casa Centro,Municipal - Cuota 2,23300.23,2025-01-28,Pagado,https://example.com/comprobantes/7daf4847f0.pdf,2025-02-01 09:50
+dbedef5003,2025-01-15 08:07,Casa Centro,Seguro Auto,80122.9,,Pagado,https://example.com/comprobantes/dbedef5003.pdf,2025-02-01 20:58
+431d2c2721,2025-01-18 10:23,Casa Centro,Luz,88833.94,2025-01-28,Pagado,,2025-02-01 15:39
+da90eeb067,2025-01-18 17:08,Casa Centro,Celulares,"$ 55.391,58",,Pagado,https://example.com/comprobantes/da90eeb067.pdf,2025-02-01 10:40
+c20aa6fcb9,2025-01-18 21:23,Departamento Norte,Gas,17810.06,2025-01-31,Pagado,,2025-02-01 19:48
+34c8ebe27a,2025-01-20 18:27,Lote Sur,Municipal - Cuota 2,12875.9,2025-01-27,Pagado,,2025-02-01 18:34
+0a373aedf8,2025-02-03 08:37,Departamento Norte,Agua,16359.41,,Pagado,,2025-03-02 20:32
+623a9c4308,2025-02-04 21:27,Casa Centro,Cable,35237.96,2025-02-11,Pagado,https://example.com/comprobantes/623a9c4308.pdf,2025-03-02 13:08
+029033da65,2025-02-05 18:43,Casa Centro,Internet,37255.45,,Pagado,,2025-03-02 20:09
+3600473139,2025-02-08 14:41,Casa Centro,Gas,31013.58,2025-02-14,Pagado,https://example.com/comprobantes/3600473139.pdf,2025-03-02 09:00
+0bfb3df063,2025-02-08 20:33, casa centro  ,Celulares,54035.58,,Pagado,,2025-03-02 13:20
+a0939f71a2,2025-02-09 16:04,Casa Vieja,Cable,23996.17,2025-02-18,Pagado,https://example.com/comprobantes/a0939f71a2.pdf,2025-03-02 18:10
+b8999a1d86,2025-02-09 18:05,Casa Centro,Municipal - Cuota 3,23601.45,2025-02-17,Pagado,,2025-03-02 19:56
+92e4eec67c,2025-02-09 20:06,Casa Centro,Farmacia,"$ 35.765,16",,Pagado,,2025-03-02 09:15
+405c457e4d,2025-02-10 10:55,Casa Centro,Luz,92.475,2025-02-19,Pagado,https://example.com/comprobantes/405c457e4d.pdf,2025-03-02 19:19
+b8ea75752d,2025-02-11 11:26,Casa Centro,Pilates,34754.7,,Pagado,https://example.com/comprobantes/b8ea75752d.pdf,2025-03-02 19:57
+2d266bf2ea,2025-02-12 14:58,Casa Centro,Gimnasio,38540.12,,Pagado,,2025-03-02 20:41
+9d89a3c811,2025-02-14 19:25,Departamento Norte, rentas - cuota 2  ,47630.65,2025-02-20,Pagado,https://example.com/comprobantes/9d89a3c811.pdf,2025-03-02 11:34
+4a335f2f59,2025-02-15 08:23,Casa Centro,Seguro Auto,71284.87,,Pagado,https://example.com/comprobantes/4a335f2f59.pdf,2025-03-02 18:31
+a8bddfa03a,2025-02-15 17:38,Lote Sur,Municipal - Cuota 3,12550.13,2025-02-20,Pagado,,2025-03-02 11:31
+bf207e863f,2025-02-17 16:50,Casa Vieja,Luz,18491.93,2025-02-26,Pagado,,2025-03-02 09:21
+a54ba8a4ca,2025-02-17 17:32,Departamento Norte,Luz,47763.62,2025-02-25,Pagado,https://example.com/comprobantes/a54ba8a4ca.pdf,2025-03-02 10:15
+4f10eceb1f,2025-02-19 18:48,Lote Sur,Luz,8.866,2025-03-06,Pagado,,2025-03-02 10:59
+51ef15ab72,2025-02-20 09:33,Departamento Norte,Gas,19779.98,2025-02-25,Pagado,https://example.com/comprobantes/51ef15ab72.pdf,2025-03-02 19:11
+2319b814fc,2025-02-20 18:28,Casa Centro,Agua,22974.51,2025-02-28,Pagado,,2025-03-02 14:50
+d942d04d55,2025-03-02 14:42,Casa Centro,Internet,39822.75,2025-03-09,Pagado,https://example.com/comprobantes/d942d04d55.pdf,2025-04-02 14:28
+2a1b0c62eb,2025-03-03 11:08,Casa Centro,Municipal - Cuota 4,24880.37,2025-03-17,Pagado,https://example.com/comprobantes/2a1b0c62eb.pdf,2025-04-02 12:28
+0513325c31,2025-03-03 17:37,Lote Sur,Municipal - Cuota 4,14175.41,2025-03-12,Pagado,,2025-04-02 10:57
+d40fc98d2e,2025-03-04 15:06,Lote Sur,Luz,9508.31,2025-03-11,Pagado,,2025-04-02 19:40
+9d08dec921,2025-03-06 12:17,Casa Vieja,Cable,22495.86,2025-03-18,Pagado,,2025-04-02 17:30
+a83f738f50,2025-03-08 10:06,Casa Centro,Celulares,61850.31,,Pagado,https://example.com/comprobantes/a83f738f50.pdf,2025-04-02 12:36
+424c80d33a,2025-03-08 13:25,Departamento Norte,Gas,18618.45,,Pagado,,2025-04-02 17:47
+755f5ba255,2025-03-08 21:33,Casa Centro,Cable,31929.95,2025-03-19,Pagado,,2025-04-02 15:04
+336b52f93c,2025-03-09 14:08,Casa Centro,Farmacia,34349.42,,Pagado,,2025-04-02 17:50
+4dafa14a55,2025-03-09 21:07,Departamento Norte, luz  ,30641.0,2025-03-15,Pagado,,2025-04-02 14:09
+92ec93e596,2025-03-11 09:02,Casa Vieja,Luz,18586.68,,Pagado,https://example.com/comprobantes/92ec93e596.pdf,2025-04-02 15:11
+e507806e71,2025-03-11 17:14,Casa Centro,Pilates,33888.84,,Pagado,,2025-04-02 14:49
+fdd6d744fd,2025-03-13 13:59,Casa Centro,Seguro Auto,85176.67,,Pagado,,2025-04-02 20:22
+7a5beec570,2025-03-13 20:45,Casa Centro,Gimnasio,39273.76,,Pagado,https://example.com/comprobantes/7a5beec570.pdf,2025-04-02 15:17
+fb87a1ec02,2025-03-13 21:47,Casa Centro, gas  ,27381.73,2025-03-22,Pagado,https://example.com/comprobantes/fb87a1ec02.pdf,2025-04-02 20:17
+68eeb19ad2,2025-03-18 20:50,Casa Centro,Luz,57594.07,2025-03-26,Pagado,https://example.com/comprobantes/68eeb19ad2.pdf,2025-04-02 09:21
+286f27c1b9,2025-04-01 14:41,Lote Sur,Luz,10408.16,2025-04-08,Pagado,https://example.com/comprobantes/286f27c1b9.pdf,2025-05-05 17:46
+84e684390c,2025-04-02 16:36,Casa Centro,Pilates,33987.42,,Pagado,,2025-05-05 16:11
+f6e2a45909,2025-04-03 11:22,Departamento Norte,Luz,31556.35,2025-04-13,Pagado,https://example.com/comprobantes/f6e2a45909.pdf,2025-05-05 16:00
+2031567f2a,2025-04-06 11:51, casa centro  ,Celulares,67948.96,,Pagado,https://example.com/comprobantes/2031567f2a.pdf,2025-05-05 19:09
+54002ccb25,2025-04-08 17:14,Casa Centro,Gas,28619.9,2025-04-13,Pagado,,2025-05-05 14:03
+b81ba827c6,2025-04-08 19:04,Departamento Norte,Gas,19807.16,2025-04-18,Pagado,https://example.com/comprobantes/b81ba827c6.pdf,2025-05-05 15:31
+29601e0211,2025-04-09 09:04,Departamento Norte,Rentas - Cuota 3,42944.52,2025-04-19,Pagado,,2025-05-05 18:39
+e25efb336e,2025-04-09 09:41,Casa Vieja, cable  ,23700.3,2025-04-22,Pagado,https://example.com/comprobantes/e25efb336e.pdf,2025-05-05 13:14
+eaba236c22,2025-04-09 13:58,Casa Centro,Seguro Auto,87103.65,,Pagado,,2025-05-05 13:33
+ca6fd69b3a,2025-04-10 13:08,Casa Centro,Internet,36883.39,2025-04-17,Pagado,,2025-05-05 17:44
+ddc9ea356a,2025-04-12 16:24,Departamento Norte,Agua,17576.39,2025-04-18,Pagado,https://example.com/comprobantes/ddc9ea356a.pdf,2025-05-05 09:18
+d6303014d0,2025-04-12 17:36,Casa Centro,Luz,51088.33,2025-04-19,Pagado,,2025-05-05 16:02
+f76b2b78b9,2025-04-13 21:33,Casa Centro,Gimnasio,45012.6,,Pagado,https://example.com/comprobantes/f76b2b78b9.pdf,2025-05-05 16:19
+519a3624d6,2025-04-13 21:49,Casa Centro,Municipal - Cuota 5,29119.04,,Pagado,,2025-05-05 16:09
+0c188df23b,2025-04-18 12:42,Lote Sur,Municipal - Cuota 5,14.498,2025-04-27,Pagado,https://example.com/comprobantes/0c188df23b.pdf,2025-05-05 09:27
+b2c0927b74,2025-04-19 08:09,Casa Centro,Farmacia,41199.2,,Pagado,,2025-05-05 18:14
+86d8b2f8b6,2025-04-19 19:58,Casa Centro,Cable,32221.46,2025-04-26,Pagado,,2025-05-05 15:37
+a32bbba89d,2025-04-20 15:12,Casa Vieja,Luz,16344.86,,Pagado,https://example.com/comprobantes/a32bbba89d.pdf,2025-05-05 15:30
+2cd08012b8,2025-04-20 20:22,Casa Centro,Agua,24002.68,2025-04-28,Pagado,https://example.com/comprobantes/2cd08012b8.pdf,2025-05-05 09:44
+6bc81c8d31,2025-05-01 20:44,Casa Centro,Luz,62645.68,2025-05-15,Pagado,https://example.com/comprobantes/6bc81c8d31.pdf,2025-06-04 10:59
+5e462363a9,2025-05-02 15:03,Departamento Norte,Gas,19417.91,2025-05-12,Pagado,,2025-06-04 09:15
+92fea82e3a,2025-05-02 17:45,Casa Centro,Celulares,62479.94,,Pagado,,2025-06-04 19:50
+d9c7cfeca8,2025-05-03 12:45,Departamento Norte,Luz,35427.17,2025-05-16,Pagado,https://example.com/comprobantes/d9c7cfeca8.pdf,2025-06-04 12:53
+69e0bda1ee,2025-05-04 20:18,Casa Centro,Gas,29433.68,2025-05-17,Pagado,https://example.com/comprobantes/69e0bda1ee.pdf,2025-06-04 11:17
+403948fe22,2025-05-05 18:11,Casa Vieja,Luz,18164.83,2025-05-19,Pagado,,2025-06-04 13:27
+39a5bab050,2025-05-06 21:36,Lote Sur,Municipal - Cuota 6,"$ 13.383,88",2025-05-14,Pagado,,2025-06-04 19:00
+e4f3c2944a,2025-05-09 18:45,Casa Centro,Gimnasio,48948.86,,Pagado,,2025-06-04 09:51
+19af527666,2025-05-10 12:17,Casa Centro,Internet,39751.48,2025-05-22,Pagado,,2025-06-04 14:17
+85ad5cba24,2025-05-12 15:16,Casa Vieja,Cable,26271.57,2025-05-20,Pagado,,2025-06-04 19:53
+2bd86d655d,2025-05-12 16:19,Casa Centro,Seguro Auto,83282.87,,Pagado,,2025-06-04 11:47
+489beab529,2025-05-18 18:38,Casa Centro, farmacia  ,42247.38,,Pagado,https://example.com/comprobantes/489beab529.pdf,2025-06-04 19:20
+ae51d05ef3,2025-05-20 14:42,CASA CENTRO,Pilates,40758.94,,Pagado,https://example.com/comprobantes/ae51d05ef3.pdf,2025-06-04 15:25
+585989dd6c,2025-05-20 15:11,Lote Sur,Luz,9638.24,2025-06-01,Pagado,https://example.com/comprobantes/585989dd6c.pdf,2025-06-04 13:01
+e1e3bb22ae,2025-05-20 17:43,Casa Centro,Cable,35810.18,,Pagado,https://example.com/comprobantes/e1e3bb22ae.pdf,2025-06-04 14:01
+d2e9d6bb7e,2025-05-20 18:05,Casa Centro,Municipal - Cuota 6,28642.45,2025-05-28,Pagado,https://example.com/comprobantes/d2e9d6bb7e.pdf,2025-06-04 09:32
+05d60bf603,2025-06-02 17:03,Departamento Norte,Rentas - Cuota 4,50255.78,2025-06-17,Pagado,https://example.com/comprobantes/05d60bf603.pdf,2025-07-03 13:30
+6a1a8cf13c,2025-06-02 21:10,Casa Centro,Celulares,60691.15,,Pagado,,2025-07-03 18:24
+0d69c165ae,2025-06-04 21:43,Casa Centro,Cable,35145.05,2025-06-15,Pagado,,2025-07-03 18:57
+1f2b429596,2025-06-05 11:46,Departamento Norte,AGUA,16224.38,2025-06-10,Pagado,https://example.com/comprobantes/1f2b429596.pdf,2025-07-03 13:49
+70e4ffc31a,2025-06-06 13:22,Casa Centro,Gimnasio,50083.75,,Pagado,,2025-07-03 14:11
+c7c37944c1,2025-06-06 17:48,Casa Centro,Agua,24617.0,2025-06-13,Pagado,https://example.com/comprobantes/c7c37944c1.pdf,2025-07-03 16:24
+4ada2cf852,2025-06-06 21:02,Casa Centro,Farmacia,36902.18,,Pagado,https://example.com/comprobantes/4ada2cf852.pdf,2025-07-03 09:00
+a96bbe3b5a,2025-06-07 19:43,Lote Sur,Luz,10547.08,,Pagado,https://example.com/comprobantes/a96bbe3b5a.pdf,2025-07-03 15:53
+b0352b6ec8,2025-06-10 10:02,Casa Vieja,LUZ,19477.41,2025-06-23,Pagado,,2025-07-03 10:53
+ff57bd56c9,2025-06-11 14:56,Departamento Norte,Gas,48963.36,2025-06-26,Pagado,,2025-07-03 15:01
+4e96b31f4a,2025-06-12 12:08,Departamento Norte,Luz,38920.79,2025-06-18,Pagado,https://example.com/comprobantes/4e96b31f4a.pdf,2025-07-03 20:33
+781e26ed31,2025-06-12 12:37,Casa Centro,Gas,77631.13,2025-06-21,Pagado,https://example.com/comprobantes/781e26ed31.pdf,2025-07-03 16:56
+62d5f0fb6a,2025-06-13 15:17,Casa Centro,Pilates,35980.02,,Pagado,,2025-07-03 11:07
+557cd2192f,2025-06-15 10:20,Casa Centro,Internet,"$ 45.535,41",2025-06-22,Pagado,,2025-07-03 13:13
+19b93c4b0b,2025-06-16 10:05,Casa Vieja,Cable,25324.63,2025-06-29,Pagado,,2025-07-03 13:29
+1bc8e60939,2025-06-17 19:39,Lote Sur,Municipal - Cuota 7,15156.01,2025-06-23,Pagado,https://example.com/comprobantes/1bc8e60939.pdf,2025-07-03 12:22
+52e45a87e8,2025-06-18 11:46,Casa Centro,MUNICIPAL - CUOTA 7,"$ 25.292,69",2025-06-28,Pagado,,2025-07-03 20:15
+55e64b9b37,2025-06-18 20:58,Casa Centro,Luz,74323.51,2025-06-25,Pagado,,2025-07-03 15:50
+e1af390a9d,2025-06-20 08:55,Casa Centro,Seguro Auto,90570.64,,Pagado,,2025-07-03 10:56
+da782351d9,2025-07-02 08:41,Casa Centro,Cable,42110.68,2025-07-09,Pagado,https://example.com/comprobantes/da782351d9.pdf,2025-08-04 14:17
+adde4b061e,2025-07-03 12:41,Casa Centro,Luz,72033.7,,Pagado,https://example.com/comprobantes/adde4b061e.pdf,2025-08-04 19:55
+b7d26404b9,2025-07-04 08:57,Lote Sur,Luz,10436.92,2025-07-11,Pagado,,2025-08-04 10:59
+52e1f85b33,2025-07-05 09:24,Casa Vieja,Cable,25980.26,2025-07-20,Pagado,https://example.com/comprobantes/52e1f85b33.pdf,2025-08-04 12:17
+254024c424,2025-07-06 12:43,Casa Centro,Seguro Auto,82648.5,,Pagado,,2025-08-04 09:22
+a3b1be6df2,2025-07-06 16:34,Casa Centro,Pilates,43764.48,,Pagado,https://example.com/comprobantes/a3b1be6df2.pdf,2025-08-04 18:42
+c11b968925,2025-07-07 15:52,Lote Sur,Municipal - Cuota 8,15401.32,2025-07-15,Pagado,https://example.com/comprobantes/c11b968925.pdf,2025-08-04 16:29
+143c28f5dc,2025-07-08 16:41,Casa Centro,Internet,39281.86,2025-07-19,Pagado,https://example.com/comprobantes/143c28f5dc.pdf,2025-08-04 16:20
+22ce072a52,2025-07-11 12:28,Casa Centro,Farmacia,40715.9,,Pagado,https://example.com/comprobantes/22ce072a52.pdf,2025-08-04 20:35
+09698f04f8,2025-07-16 19:41,CASA CENTRO,Municipal - Cuota 8,26581.31,2025-07-21,Pagado,https://example.com/comprobantes/09698f04f8.pdf,2025-08-04 18:40
+181d30a290,2025-07-16 19:42,Departamento Norte,Gas,50417.76,2025-07-26,Pagado,,2025-08-04 13:35
+8d0c6f3051,2025-07-17 10:31,Casa Vieja,Luz,19791.76,2025-07-22,Pagado,,2025-08-04 11:44
+57f34a7949,2025-07-17 16:13, departamento norte  ,Luz,40555.0,2025-08-01,Pagado,https://example.com/comprobantes/57f34a7949.pdf,2025-08-04 17:49
+baa9660a5a,2025-07-17 19:44,Casa Centro,Gas,71469.09,2025-07-31,Pagado,https://example.com/comprobantes/baa9660a5a.pdf,2025-08-04 17:57
+6cd8e8b97c,2025-07-18 12:56,Casa Centro,CELULARES,69964.99,,Pagado,,2025-08-04 19:03
+35336d7786,2025-07-18 18:13,Casa Centro,Gimnasio,51419.38,,Pagado,,2025-08-04 20:41
+64bf2b43b4,2025-08-01 15:10,Casa Vieja,Cable,25667.88,2025-08-14,Pagado,,2025-09-04 13:43
+36c6097cd8,2025-08-01 18:04,Departamento Norte,Rentas - Cuota 5,52833.97,2025-08-09,Pagado,,2025-09-04 20:56
+7c94a1eab0,2025-08-04 11:46,Casa Centro,Celulares,62866.91,,Pagado,,2025-09-04 13:39
+9da0180791,2025-08-05 13:38,Casa Centro,Agua,22882.32,2025-08-10,Pagado,,2025-09-04 10:50
+54735d88f3,2025-08-07 13:31,Casa Centro,Seguro Auto,82369.8,,Pagado,,2025-09-04 14:51
+6e6789e7d0,2025-08-08 12:26,Lote Sur,Municipal - Cuota 9,"$ 13.480,56",2025-08-19,Pagado,https://example.com/comprobantes/6e6789e7d0.pdf,2025-09-04 20:39
+9e33fd862d,2025-08-11 16:03,Casa Centro,Gas,74440.82,2025-08-16,Pagado,,2025-09-04 19:45
+8edff0b9bf,2025-08-12 08:35, casa centro  ,Farmacia,45901.39,,Pagado,https://example.com/comprobantes/8edff0b9bf.pdf,2025-09-04 17:05
+a5e7d73d1d,2025-08-12 11:26,Casa Centro,Gimnasio,47238.28,,Pagado,,2025-09-04 13:12
+8fff2336e9,2025-08-12 12:13,Departamento Norte,LUZ,41804.95,2025-08-26,Pagado,,2025-09-04 16:15
+4b0b39dccf,2025-08-12 16:51,Departamento Norte,Agua,19507.63,2025-08-25,Pagado,,2025-09-04 11:49
+c6324bcc3d,2025-08-12 20:37,Casa Centro,Cable,40974.94,2025-08-25,Pagado,,2025-09-04 10:11
+06275c75dc,2025-08-14 18:52,Lote Sur,Luz,11.665,2025-08-20,Pagado,https://example.com/comprobantes/06275c75dc.pdf,2025-09-04 13:35
+438e7d3f5a,2025-08-17 09:24,Casa Centro,Internet,48334.87,2025-08-22,Pagado,https://example.com/comprobantes/438e7d3f5a.pdf,2025-09-04 20:59
+288150e0c9,2025-08-17 11:11,Casa Centro,Municipal - Cuota 9,30720.21,,Pagado,https://example.com/comprobantes/288150e0c9.pdf,2025-09-04 12:42
+823cd30e99,2025-08-18 21:14,Casa Centro,Luz,68780.3,2025-09-02,Pagado,,2025-09-04 15:24
+1b80b9ec30,2025-08-19 08:44,Casa Vieja,Luz,17945.75,2025-08-25,Pagado,https://example.com/comprobantes/1b80b9ec30.pdf,2025-09-04 16:24
+c0d9f48bbd,2025-08-19 21:03,Casa Centro,Pilates,37807.98,,Pagado,,2025-09-04 13:42
+615228ed8d,2025-08-20 17:15,Departamento Norte,Gas,54552.32,2025-08-25,Pagado,,2025-09-04 13:01
+07a1b24627,2025-09-03 19:04,Casa Centro,Cable,38401.16,2025-09-08,Pagado,,2025-10-03 09:35
+380a58f43c,2025-09-05 19:46,Departamento Norte,Luz,40266.85,2025-09-17,Pagado,,2025-10-03 19:13
+bdb652ae99,2025-09-06 08:20,Casa Centro,Luz,69678.81,2025-09-14,Pagado,,2025-10-03 14:56
+cf6a241f46,2025-09-06 13:38,Casa Vieja,Luz,18745.1,2025-09-12,Pagado,https://example.com/comprobantes/cf6a241f46.pdf,2025-10-03 18:10
+57af82e70c,2025-09-09 10:46,Casa Centro, pilates  ,43330.26,,Pagado,,2025-10-03 11:06
+fb0a3731ab,2025-09-12 14:30,Departamento Norte,Gas,23598.26,2025-09-24,Pagado,,2025-10-03 13:53
+8001b062c1,2025-09-12 15:50,Lote Sur,Municipal - Cuota 10,14831.57,2025-09-24,Pagado,,2025-10-03 13:13
+2997a418b8,2025-09-14 08:15,Casa Vieja,Cable,27664.78,2025-09-19,Pagado,https://example.com/comprobantes/2997a418b8.pdf,2025-10-03 11:16
+2c1bdc74a9,2025-09-15 13:49,Casa Centro,Gas,35129.81,2025-09-24,Pagado,,2025-10-03 17:12
+382baa43c9,2025-09-16 21:30,Casa Centro,Gimnasio,49875.55,,Pagado,,2025-10-03 11:39
+fbce7968b7,2025-09-17 08:42,Casa Centro,Municipal - Cuota 10,29608.39,2025-09-25,Pagado,,2025-10-03 11:36
+90f8205aa7,2025-09-17 14:38,Casa Centro,Farmacia,47358.71,,Pagado,,2025-10-03 10:13
+af811db4af,2025-09-17 21:58,Casa Centro,Celulares,63721.87,,Pagado,https://example.com/comprobantes/af811db4af.pdf,2025-10-03 18:38
+e4392a9fc4,2025-09-18 15:41,Casa Centro,Internet,43177.56,2025-09-25,Pagado,,2025-10-03 17:05
+171e158e2f,2025-09-18 16:48,Casa Centro,Seguro Auto,83860.52,,Pagado,https://example.com/comprobantes/171e158e2f.pdf,2025-10-03 19:41
+5d60e696ff,2025-09-19 16:36,Lote Sur, luz  ,11445.48,2025-09-26,Pagado,https://example.com/comprobantes/5d60e696ff.pdf,2025-10-03 12:33
+9d7e1f48c4,2025-10-03 18:42,Casa Centro,Pilates,39653.72,,Pagado,https://example.com/comprobantes/9d7e1f48c4.pdf,2025-11-04 14:39
+cbd02a6cbb,2025-10-04 20:32,Lote Sur,Municipal - Cuota 11,14998.22,2025-10-13,Pagado,https://example.com/comprobantes/cbd02a6cbb.pdf,2025-11-04 12:48
+48157511ad,2025-10-05 12:30,Casa Centro,Gas,"$ 33.244,25",2025-10-13,Pagado,https://example.com/comprobantes/48157511ad.pdf,2025-11-04 20:50
+43106793b6,2025-10-05 15:59,Departamento Norte,LUZ,40180.14,2025-10-19,Pagado,https://example.com/comprobantes/43106793b6.pdf,2025-11-04 15:39
+cd56a3dccc,2025-10-06 09:13,Casa Centro,Municipal - Cuota 11,32223.55,2025-10-19,Pagado,https://example.com/comprobantes/cd56a3dccc.pdf,2025-11-04 19:00
+43df6c0d60,2025-10-08 19:15,Casa Centro,Gimnasio,54096.38,,Pagado,https://example.com/comprobantes/43df6c0d60.pdf,2025-11-04 11:49
+936769b0f1,2025-10-09 11:38,Lote Sur,Luz,10848.86,2025-10-17,Pagado,https://example.com/comprobantes/936769b0f1.pdf,2025-11-04 17:18
+2cd1fa82a6,2025-10-10 19:38,Departamento Norte,Gas,24854.83,2025-10-15,Pagado,,2025-11-04 17:18
+cdf03c664b,2025-10-12 21:02,Casa Centro,Luz,65708.14,2025-10-25,Pagado,https://example.com/comprobantes/cdf03c664b.pdf,2025-11-04 20:36
+b4bca726eb,2025-10-13 14:37,Departamento Norte,Rentas - Cuota 6,53982.24,2025-10-21,Pagado,https://example.com/comprobantes/b4bca726eb.pdf,2025-11-04 18:22
+43d5098e07,2025-10-14 13:33,Casa Vieja,Cable,29198.74,,Pagado,https://example.com/comprobantes/43d5098e07.pdf,2025-11-04 10:35
+8008560684,2025-10-14 15:34,Casa Centro,Seguro Auto,86243.2,,Pagado,https://example.com/comprobantes/8008560684.pdf,2025-11-04 10:44
+1d7b62659e,2025-10-15 18:29,Casa Vieja,Luz,19996.37,2025-10-29,Pagado,https://example.com/comprobantes/1d7b62659e.pdf,2025-11-04 20:14
+65b49b4b72,2025-10-16 12:19,Casa Centro,Agua,26128.77,2025-10-30,Pagado,,2025-11-04 16:50
+e437f3f32b,2025-10-16 13:22,Casa Centro,Farmacia,48622.79,,Pagado,https://example.com/comprobantes/e437f3f32b.pdf,2025-11-04 12:31
+b0349651d6,2025-10-17 09:33,Casa Centro,Cable,37244.73,2025-10-22,Pagado,,2025-11-04 18:16
+aefde6849b,2025-10-18 14:36,Casa Centro,Internet,44263.38,2025-10-28,Pagado,https://example.com/comprobantes/aefde6849b.pdf,2025-11-04 11:23
+2e7da56b6e,2025-10-19 21:17,Casa Centro,Celulares,69636.71,,Pagado,,2025-11-04 18:08
+09ac8cdcaf,2025-10-20 16:33,Departamento Norte,Agua,17781.15,2025-10-28,Pagado,https://example.com/comprobantes/09ac8cdcaf.pdf,2025-11-04 13:49
+5319ca9c1b,2025-11-01 08:43,Casa Centro,Luz,66519.71,2025-11-09,Pagado,https://example.com/comprobantes/5319ca9c1b.pdf,2025-12-05 13:30
+6930463008,2025-11-01 16:23,Casa Centro,Seguro Auto,91836.29,,Pagado,,2025-12-05 19:24
+18a13ea66d,2025-11-02 11:52,Casa Centro,Municipal - Cuota 12,32973.44,2025-11-11,Pagado,https://example.com/comprobantes/18a13ea66d.pdf,2025-12-05 13:22
+695da3f9cf,2025-11-03 15:19,Casa Centro,PILATES,44465.26,,Pagado,https://example.com/comprobantes/695da3f9cf.pdf,2025-12-05 11:22
+9332eeeb38,2025-11-04 13:55,Departamento Norte,Luz,35093.3,2025-11-19,Pagado,https://example.com/comprobantes/9332eeeb38.pdf,2025-12-05 14:20
+bc3f5560cd,2025-11-05 09:41,Casa Vieja,Cable,26892.4,2025-11-16,Pagado,https://example.com/comprobantes/bc3f5560cd.pdf,2025-12-05 09:02
+e0efd1b588,2025-11-07 10:25, casa vieja  ,Luz,22232.99,2025-11-13,Pagado,https://example.com/comprobantes/e0efd1b588.pdf,2025-12-05 10:06
+6e8e2ac3ff,2025-11-08 21:06,Casa Centro,Cable,46410.16,2025-11-17,Pagado,,2025-12-05 16:51
+b36b49acc6,2025-11-11 13:11,Casa Centro,Gas,40455.13,2025-11-23,Pagado,,2025-12-05 18:08
+f97799fddb,2025-11-11 21:30,Casa Centro,Farmacia,47380.6,,Pagado,,2025-12-05 20:34
+2a69fb2fe6,2025-11-12 19:37,LOTE SUR,Municipal - Cuota 12,17112.92,2025-11-25,Pagado,https://example.com/comprobantes/2a69fb2fe6.pdf,2025-12-05 20:44
+50b876a455,2025-11-14 15:08,Casa Centro,Internet,42972.87,2025-11-29,Pagado,,2025-12-05 15:06
+9d618dde71,2025-11-16 20:47,Departamento Norte,Gas,25560.28,2025-11-28,Pagado,https://example.com/comprobantes/9d618dde71.pdf,2025-12-05 14:26
+7dec0dfc3a,2025-11-18 08:44,Casa Centro,CELULARES,70952.88,,Pagado,,2025-12-05 13:38
+3a57f7d71f,2025-11-19 14:54,Lote Sur,Luz,11771.11,2025-11-25,Pagado,https://example.com/comprobantes/3a57f7d71f.pdf,2025-12-05 15:17
+a2bfb8abb9,2025-11-20 15:40,Casa Centro,Gimnasio,49518.89,,Pagado,,2025-12-05 14:30
+523d211daf,2025-12-01 17:54,Casa Vieja,Luz,20339.63,2025-12-11,Pagado,,2026-01-04 17:43
+b79b1fc6d1,2025-12-02 13:14,Casa Centro,Gimnasio,55241.76,,Pagado,https://example.com/comprobantes/b79b1fc6d1.pdf,2026-01-04 10:29
+f0be54898e,2025-12-02 13:35,Casa Centro,Pilates,47.940,,Pagado,,2026-01-04 18:17
+e8ccca1e14,2025-12-03 14:40,Casa Centro,Luz,103825.22,2025-12-11,Pagado,,2026-01-04 17:51
+c2ff39a117,2025-12-03 18:39, departamento norte  ,Agua,18533.9,2025-12-13,Pagado,,2026-01-04 10:08
+f113f39289,2025-12-03 21:19,Casa Centro,Celulares,76407.41,,Pagado,https://example.com/comprobantes/f113f39289.pdf,2026-01-04 15:12
+f6ae7300eb,2025-12-04 16:42,Casa Centro,Municipal - Cuota 1,"$ 32.302,05",2025-12-12,Pagado,https://example.com/comprobantes/f6ae7300eb.pdf,2026-01-04 17:33
+19310dc9d1,2025-12-07 09:31,Casa Centro,Farmacia,50539.71,,Pagado,https://example.com/comprobantes/19310dc9d1.pdf,2026-01-04 18:44
+a31c405045,2025-12-07 21:04,Casa Centro,Gas,36227.07,2025-12-14,Pagado,https://example.com/comprobantes/a31c405045.pdf,2026-01-04 14:01
+2df28f9444,2025-12-08 17:40,Casa Centro,Seguro Auto,93374.24,,Pagado,https://example.com/comprobantes/2df28f9444.pdf,2026-01-04 18:22
+b6c4a531cd,2025-12-09 21:24,Casa Centro,Agua,25460.67,2025-12-14,Pagado,https://example.com/comprobantes/b6c4a531cd.pdf,2026-01-04 09:12
+e4ce36e92a,2025-12-11 16:50,Departamento Norte,Rentas - Cuota 1,57738.5,2025-12-26,Pagado,https://example.com/comprobantes/e4ce36e92a.pdf,2026-01-04 11:16
+c0d7f2a678,2025-12-16 13:29, casa centro  ,Internet,48.057,2025-12-21,Pagado,,2026-01-04 16:11
+dd0d559b64,2025-12-16 18:19,Departamento Norte,Luz,58855.72,2025-12-24,Pagado,,2026-01-04 09:10
+7db271115b,2025-12-16 19:28,Lote Sur,Luz,12694.11,2025-12-29,Pagado,https://example.com/comprobantes/7db271115b.pdf,2026-01-04 13:55
+b7200291bb,2025-12-18 08:11,CASA CENTRO,Cable,"$ 40.389,42",2025-12-24,Pagado,https://example.com/comprobantes/b7200291bb.pdf,2026-01-04 12:21
+d14bb13407,2025-12-18 10:04,Lote Sur,MUNICIPAL - CUOTA 1,17357.31,2025-12-31,Pagado,https://example.com/comprobantes/d14bb13407.pdf,2026-01-04 15:46
+52a41247a2,2025-12-18 10:39,Casa Vieja, cable  ,28925.43,2025-12-27,Pagado,https://example.com/comprobantes/52a41247a2.pdf,2026-01-04 11:11
+940ac013d5,2025-12-19 09:25,Departamento Norte,Gas,26813.08,,Pagado,,2026-01-04 10:15
+af331e91f2,2026-01-02 21:14,Casa Centro,Gimnasio,51678.53,,Pagado,https://example.com/comprobantes/af331e91f2.pdf,2026-02-04 09:15
+e6d3616b3a,2026-01-03 19:20,Departamento Norte,Luz,61570.89,2026-01-15,Pagado,,2026-02-04 13:02
+49d1f44c8d,2026-01-05 21:53,Casa Centro,Pilates,50510.16,,Pagado,https://example.com/comprobantes/49d1f44c8d.pdf,2026-02-04 09:21
+b0f17f3f92,2026-01-07 21:20,Casa Centro,Internet,54905.91,2026-01-12,Pagado,,2026-02-04 18:09
+d36e3b0507,2026-01-11 21:23,Casa Centro,Gas,42759.63,2026-01-22,Pagado,,2026-02-04 17:59
+985832c8de,2026-01-12 11:20,Casa Centro,Farmacia,47465.44,,Pagado,,2026-02-04 16:39
+fb08dfaaf8,2026-01-12 15:28,CASA CENTRO,Cable,46671.14,,Pagado,https://example.com/comprobantes/fb08dfaaf8.pdf,2026-02-04 09:19
+38170fad32,2026-01-13 15:48,Lote Sur,Municipal - Cuota 2,15185.54,2026-01-27,Pagado,https://example.com/comprobantes/38170fad32.pdf,2026-02-04 16:36
+86a9dcfe52,2026-01-13 17:57,Casa Centro,Seguro Auto,105398.33,,Pagado,https://example.com/comprobantes/86a9dcfe52.pdf,2026-02-04 18:17
+5681338bdc,2026-01-14 09:10,Casa Centro,Luz,117286.09,2026-01-21,Pagado,,2026-02-04 14:35
+95e3be7ca0,2026-01-15 13:09,Casa Centro,Municipal - Cuota 2,30663.19,2026-01-22,Pagado,https://example.com/comprobantes/95e3be7ca0.pdf,2026-02-04 18:58
+858be27516,2026-01-18 11:13,Casa Centro,Celulares,73334.02,,Pagado,,2026-02-04 20:44
+c66f3acf33,2026-01-18 14:16,Casa Vieja,Luz,23338.85,2026-01-24,Pagado,,2026-02-04 15:41
+441257429e,2026-01-18 17:47,Casa Vieja,Cable,30086.28,2026-01-31,Pagado,,2026-02-04 19:26
+59559a8f54,2026-01-19 14:05,Departamento Norte,Gas,27153.25,2026-01-24,Pagado,,2026-02-04 12:47
+864e0648d0,2026-01-20 08:40,Lote Sur,Luz,12418.85,2026-02-04,Pagado,https://example.com/comprobantes/864e0648d0.pdf,2026-02-04 12:09
+e9da221b85,2026-02-01 09:24,Casa Centro,LUZ,114728.13,2026-02-16,Pagado,,2026-03-01 19:24
+647d6c3d2a,2026-02-02 11:59,CASA CENTRO,Cable,47545.04,2026-02-15,Pagado,,2026-03-01 13:15
+a2730bc657,2026-02-03 09:45,Casa Centro,Celulares,83535.73,,Pagado,https://example.com/comprobantes/a2730bc657.pdf,2026-03-01 17:39
+9ad89c83f6,2026-02-03 19:49,Departamento Norte,Rentas - Cuota 2,55045.67,2026-02-15,Pagado,https://example.com/comprobantes/9ad89c83f6.pdf,2026-03-01 16:08
+f669fe890f,2026-02-05 19:01,Departamento Norte,Gas,28410.64,2026-02-15,Pagado,https://example.com/comprobantes/f669fe890f.pdf,2026-03-01 20:17
+9cfc6795e2,2026-02-07 09:08,Departamento Norte,Agua,19448.18,,Pagado,,2026-03-01 12:43
+69f3402dd3,2026-02-08 08:26,Lote Sur,Luz,11521.33,2026-02-13,Pagado,https://example.com/comprobantes/69f3402dd3.pdf,2026-03-01 11:59
+a734ee0b67,2026-02-10 17:21,Casa Centro,Municipal - Cuota 3,33702.21,2026-02-22,Pagado,https://example.com/comprobantes/a734ee0b67.pdf,2026-03-01 13:44
+c40b3d6dc9,2026-02-13 16:24,Casa Centro,Seguro Auto,113917.4,,Pagado,https://example.com/comprobantes/c40b3d6dc9.pdf,2026-03-01 11:55
+dd7c12d198,2026-02-13 16:45,Casa Centro,Gas,37760.54,2026-02-19,Pagado,https://example.com/comprobantes/dd7c12d198.pdf,2026-03-01 17:59
+f5854dc3bf,2026-02-13 18:08,Casa Centro,Agua,26518.82,2026-02-19,Pagado,,2026-03-01 18:09
+9c4b5f174b,2026-02-15 10:27,Casa Centro,Farmacia,52645.0,,Pagado,,2026-03-01 19:28
+75dde4f5c1,2026-02-15 21:39,Lote Sur,Municipal - Cuota 3,18657.94,2026-02-27,Pagado,,2026-03-01 15:46
+95c75aec94,2026-02-17 09:11,Casa Centro,Gimnasio,52339.09,,Pagado,,2026-03-01 16:01
+ea9099a283,2026-02-17 10:27, departamento norte  ,Luz,69634.63,2026-02-24,Pagado,https://example.com/comprobantes/ea9099a283.pdf,2026-03-01 11:20
+63e0f0fe79,2026-02-17 12:51,Casa Centro,INTERNET,56397.59,2026-02-22,Pagado,,2026-03-01 13:14
+c38420e0d8,2026-02-17 16:25, casa vieja  ,Cable,33419.83,2026-02-22,Pagado,,2026-03-01 13:49
+e133b1d0dc,2026-02-19 19:57,Casa Centro,Pilates,44456.19,,Pagado,https://example.com/comprobantes/e133b1d0dc.pdf,2026-03-01 11:45
+e0a43262b3,2026-02-20 19:36,CASA VIEJA,Luz,21950.19,2026-03-06,Pagado,,2026-03-01 09:56
+5755520712,2026-03-01 09:43,Casa Centro,Gimnasio,59018.27,,Pagado,https://example.com/comprobantes/5755520712.pdf,2026-04-02 12:21
+9b0178de26,2026-03-01 15:31,Casa Centro,Gas,43074.94,2026-03-13,Pagado,,2026-04-02 15:28
+7b16718639,2026-03-02 09:36,Departamento Norte,Gas,25682.41,2026-03-17,Pagado,,2026-04-02 15:38
+72f601e005,2026-03-02 14:19,Casa Centro,Luz,69262.58,2026-03-11,Pagado,https://example.com/comprobantes/72f601e005.pdf,2026-04-02 09:39
+16eb9e54e0,2026-03-02 18:36,Casa Centro,Internet,48860.61,2026-03-16,Pagado,https://example.com/comprobantes/16eb9e54e0.pdf,2026-04-02 18:42
+22788773ed,2026-03-03 20:27,Departamento Norte,Luz,41814.07,,Pagado,https://example.com/comprobantes/22788773ed.pdf,2026-04-02 12:44
+9d2134e15b,2026-03-09 16:36,Lote Sur,Luz,13541.37,2026-03-23,Pagado,https://example.com/comprobantes/9d2134e15b.pdf,2026-04-02 11:56
+cba01e31f5,2026-03-10 11:00,Lote Sur,Municipal - Cuota 4,17913.78,,Pagado,https://example.com/comprobantes/cba01e31f5.pdf,2026-04-02 15:02
+d747cc3a66,2026-03-12 09:09,Casa Centro,Seguro Auto,111103.34,,Pagado,https://example.com/comprobantes/d747cc3a66.pdf,2026-04-02 18:38
+85d5c97d5d,2026-03-14 19:03,Casa Centro,Celulares,86454.09,,Pagado,https://example.com/comprobantes/85d5c97d5d.pdf,2026-04-02 12:36
+a5091a5875,2026-03-16 15:51,Casa Centro,Pilates,51946.13,,Pagado,https://example.com/comprobantes/a5091a5875.pdf,2026-04-02 14:29
+02365bc763,2026-03-18 20:40,Casa Centro,Farmacia,48.959,,Pagado,,2026-04-02 13:32
+8ea0ee404f,2026-03-20 08:15,Casa Centro,Cable,42.815,2026-04-02,Pagado,,2026-04-02 14:02
+bf7491050c,2026-03-20 17:50,Casa Centro,Municipal - Cuota 4,36403.31,2026-04-02,Pagado,https://example.com/comprobantes/bf7491050c.pdf,2026-04-02 14:57
+23d1291d13,2026-04-02 09:13,Casa Centro,Celulares,"$ 83.757,12",,Pagado,,2026-05-04 11:42
+2d6454a82a,2026-04-02 09:24,Departamento Norte,Gas,30205.41,2026-04-07,Pagado,,2026-05-04 16:39
+9305c14422,2026-04-02 09:33,Casa Centro,Agua,29749.03,2026-04-17,Pagado,,2026-05-04 13:17
+b550830841,2026-04-04 21:50,Casa Centro,Luz,71123.3,2026-04-13,Pagado,https://example.com/comprobantes/b550830841.pdf,2026-05-04 16:53
+122bd8ad4d,2026-04-05 19:51,Departamento Norte,Luz,42.328,2026-04-14,Pagado,https://example.com/comprobantes/122bd8ad4d.pdf,2026-05-04 09:30
+bd13f0e33f,2026-04-06 18:42,Casa Centro,Gimnasio,62220.37,,Pagado,,2026-05-04 16:20
+4f860c7b68,2026-04-07 13:59,Casa Centro,Cable,47916.4,2026-04-19,Pagado,,2026-05-04 17:43
+09c8f216c1,2026-04-07 16:19,Casa Centro,Gas,"$ 45.705,86",2026-04-14,Pagado,,2026-05-04 16:57
+85dd643387,2026-04-07 19:02,Casa Centro, internet  ,59217.42,2026-04-19,Pagado,https://example.com/comprobantes/85dd643387.pdf,2026-05-04 10:21
+39f28bf846,2026-04-10 18:41,Departamento Norte,Rentas - Cuota 3,58741.84,2026-04-22,Pagado,https://example.com/comprobantes/39f28bf846.pdf,2026-05-04 11:44
+1007bf63ee,2026-04-11 20:55,Lote Sur,Luz,14060.2,2026-04-21,Pagado,https://example.com/comprobantes/1007bf63ee.pdf,2026-05-04 14:38
+f9141b9098,2026-04-11 21:12,Departamento Norte,Agua,21327.31,2026-04-26,Pagado,,2026-05-04 20:29
+67f4b4c704,2026-04-15 10:19,Casa Centro,Pilates,50462.29,,Pagado,https://example.com/comprobantes/67f4b4c704.pdf,2026-05-04 15:20
+1d460d113d,2026-04-15 18:07,Casa Centro,Municipal - Cuota 5,36168.89,2026-04-24,Pagado,https://example.com/comprobantes/1d460d113d.pdf,2026-05-04 14:35
+3557390b03,2026-04-16 14:04,Casa Centro,Farmacia,52406.67,,Pagado,,2026-05-04 14:34
+12a64272a2,2026-04-17 09:25,Lote Sur,Municipal - Cuota 5,18236.83,2026-04-23,Pagado,,2026-05-04 18:15
+939d96232d,2026-04-18 12:24,Casa Centro,Seguro Auto,102103.51,,Pagado,https://example.com/comprobantes/939d96232d.pdf,2026-05-04 19:19
+fdf997f697,2026-05-01 10:46,Casa Centro,Internet,49855.92,2026-05-13,Pagado,https://example.com/comprobantes/fdf997f697.pdf,2026-06-04 20:38
+27d25c7d37,2026-05-05 17:59,Casa Centro,Celulares,94270.22,,Pagado,,2026-06-04 19:28
+d7bbff16e9,2026-05-06 11:36,Casa Centro,Seguro Auto,117639.76,,Pagado,https://example.com/comprobantes/d7bbff16e9.pdf,2026-06-04 11:29
+ecd7e4527a,2026-05-06 15:08,Casa Centro,Cable,49556.97,2026-05-14,Pagado,https://example.com/comprobantes/ecd7e4527a.pdf,2026-06-04 11:08
+479da4ec0f,2026-05-09 12:08,Casa Centro,Gimnasio,65707.42,,Pagado,https://example.com/comprobantes/479da4ec0f.pdf,2026-06-04 18:47
+6782ab23a0,2026-05-12 09:37,Casa Centro, luz  ,81150.72,2026-05-17,Pagado,,2026-06-04 09:00
+6e3c38c3f0,2026-05-12 09:55,Casa Centro,Gas,44722.37,2026-05-21,Pagado,,2026-06-04 15:27
+ecb1eedf64,2026-05-12 20:18,Lote Sur,Municipal - Cuota 6,17797.04,2026-05-21,Pagado,https://example.com/comprobantes/ecb1eedf64.pdf,2026-06-04 19:30
+422ce6f908,2026-05-15 13:51,Casa Centro,Pilates,47590.59,,Pagado,,2026-06-04 09:21
+fa0890f506,2026-05-17 12:26,Departamento Norte,Luz,47100.15,2026-05-30,Pagado,https://example.com/comprobantes/fa0890f506.pdf,2026-06-04 20:05
+8514072edb,2026-05-17 21:48,Departamento Norte,Gas,26598.89,2026-05-26,Pagado,,2026-06-04 19:04
+57e7515d4b,2026-05-18 20:37,LOTE SUR,Luz,13791.35,2026-05-27,Pagado,https://example.com/comprobantes/57e7515d4b.pdf,2026-06-04 18:46
+4afd888cbd,2026-05-19 08:42,Casa Centro,Farmacia,54038.12,,Pagado,,2026-06-04 17:04
+73d1f03374,2026-05-20 10:29,Casa Centro,Municipal - Cuota 6,"$ 40.005,46",2026-06-02,Pagado,https://example.com/comprobantes/73d1f03374.pdf,2026-06-04 16:54
+e7b1356d67,2026-06-03 18:29,Departamento Norte,Luz,57153.1,2026-06-12,Pagado,,2026-07-04 13:49
+4ea4b65cfa,2026-06-03 20:34,Casa Centro,Pilates,52326.26,,Pagado,https://example.com/comprobantes/4ea4b65cfa.pdf,2026-07-04 09:02
+1ba4b1cf6a,2026-06-05 16:49,Departamento Norte,Agua,23.037,2026-06-16,Pagado,,2026-07-04 18:46
+ec3ba4f2ba,2026-06-05 19:37,Casa Centro,Seguro Auto,"$ 124.001,50",,Pagado,https://example.com/comprobantes/ec3ba4f2ba.pdf,2026-07-04 18:02
+11d4e99a65,2026-06-06 13:35,Casa Centro,Internet,54792.65,2026-06-11,Pagado,https://example.com/comprobantes/11d4e99a65.pdf,2026-07-04 12:46
+98f041e4f7,2026-06-07 08:01,Casa Centro,Agua,30099.87,2026-06-21,Pagado,,2026-07-04 20:07
+64958c9cfd,2026-06-09 12:51,Casa Centro,Cable,48051.99,2026-06-15,Pagado,https://example.com/comprobantes/64958c9cfd.pdf,2026-07-04 12:33
+8d2d36db7e,2026-06-10 18:12,Casa Centro,Farmacia,54096.53,,Pagado,https://example.com/comprobantes/8d2d36db7e.pdf,2026-07-04 10:40
+670af5e4a9,2026-06-11 20:46,Casa Centro,Celulares,85266.11,,Pagado,https://example.com/comprobantes/670af5e4a9.pdf,2026-07-04 19:55
+ffa1dc9cab,2026-06-12 13:43,Lote Sur,Municipal - Cuota 7,19132.0,2026-06-21,Pagado,,2026-07-04 10:53
+2d43c1136c,2026-06-13 13:03,Departamento Norte,Gas,58950.68,2026-06-22,Pagado,https://example.com/comprobantes/2d43c1136c.pdf,2026-07-04 11:41
+180a802167,2026-06-13 18:20,Casa Centro,Gas,102669.92,2026-06-26,Pagado,,2026-07-04 19:54
+00a3ed033a,2026-06-15 08:57,Departamento Norte,Rentas - Cuota 4,63774.06,2026-06-27,Pagado,,2026-07-04 15:36
+70a1fe9bc6,2026-06-16 09:56,Casa Centro,Gimnasio,65303.69,,Pagado,,2026-07-04 18:15
+cfc7eb7d43,2026-06-16 15:27,Lote Sur,LUZ,12280.87,2026-06-27,Pagado,,2026-07-04 16:07
+b4aefa823b,2026-06-16 19:48,Casa Centro,Luz,95194.4,2026-06-29,Pagado,https://example.com/comprobantes/b4aefa823b.pdf,2026-07-04 13:59
+90a5dd2836,2026-06-20 10:24,Casa Centro,Municipal - Cuota 7,34632.92,2026-07-05,Pagado,,2026-07-04 13:29
+837c2cfbcf,2026-07-02 16:11,Lote Sur,Municipal - Cuota 8,17819.17,2026-07-09,Pagado,https://example.com/comprobantes/837c2cfbcf.pdf,2026-08-02 14:26
+7d8592a38f,2026-07-03 14:54,Casa Centro,Seguro Auto,126646.24,,Pagado,,2026-08-02 09:46
+d24eada8d3,2026-07-05 08:11,Casa Centro,Luz,101987.35,,Pagado,,2026-08-02 10:07
+d3a08fa1c6,2026-07-06 19:31,Departamento Norte,LUZ,51511.24,2026-07-20,Pagado,,2026-08-02 10:33
+1e102f4f5c,2026-07-07 20:02,Casa Centro,Cable,47857.39,2026-07-21,Pagado,https://example.com/comprobantes/1e102f4f5c.pdf,2026-08-02 11:28
+531c31aaf3,2026-07-11 11:49,Casa Centro,Farmacia,52532.21,,Pagado,https://example.com/comprobantes/531c31aaf3.pdf,2026-08-02 12:04
+9a4b8fb475,2026-07-11 11:56,Casa Centro,Celulares,88823.4,,Pagado,https://example.com/comprobantes/9a4b8fb475.pdf,2026-08-02 18:35
+2055fcf991,2026-07-12 12:12,Casa Centro,Pilates,50462.32,,Pagado,https://example.com/comprobantes/2055fcf991.pdf,2026-08-02 16:29
+256f94da50,2026-07-16 08:56,Casa Centro,Gimnasio,64125.98,,Pagado,https://example.com/comprobantes/256f94da50.pdf,2026-08-02 16:46
+0d0b099fcc,2026-07-16 15:11,Lote Sur,Luz,14935.92,2026-07-23,Pagado,,2026-08-02 16:02
+9ca1d78199,2026-07-19 08:08,Casa Centro,Internet,55073.89,2026-07-25,Pagado,https://example.com/comprobantes/9ca1d78199.pdf,2026-08-02 09:11
+2434c6ea9b,2026-07-19 12:26,Casa Centro,Municipal - Cuota 8,41998.43,2026-07-31,Pagado,,2026-08-02 18:44
+d5cfbfd796,2026-07-20 11:04,Casa Centro,Gas,99273.57,2026-07-28,Pagado,,2026-08-02 18:34
+c576d6dc39,2026-07-20 13:55,Departamento Norte, gas  ,72534.85,2026-08-02,Pagado,,2026-08-02 11:43
+1c0d333496,2026-08-02 16:58,Casa Centro, municipal - cuota 9  ,42689.09,2026-08-17,Pagado,https://example.com/comprobantes/1c0d333496.pdf,2026-09-04 19:35
+b21cada48a,2026-08-06 12:04,Departamento Norte,Rentas - Cuota 5,64598.93,2026-08-12,Pagado,https://example.com/comprobantes/b21cada48a.pdf,2026-09-04 09:18
+b629298691,2026-08-06 17:59,Casa Centro,Gimnasio,65529.94,,Pagado,https://example.com/comprobantes/b629298691.pdf,2026-09-04 19:50
+17ffbb4bcc,2026-08-07 10:22,Casa Centro,Cable,55342.01,2026-08-16,Pagado,https://example.com/comprobantes/17ffbb4bcc.pdf,2026-09-04 18:47
+51fe67e8e9,2026-08-08 09:02,Casa Centro,Pilates,51275.75,,Pagado,https://example.com/comprobantes/51fe67e8e9.pdf,2026-09-04 20:02
+ede44e7cd1,2026-08-08 11:20,Casa Centro,Luz,"$ 105.238,10",2026-08-19,Pagado,https://example.com/comprobantes/ede44e7cd1.pdf,2026-09-04 09:02
+466c451540,2026-08-08 13:22,Departamento Norte,Gas,71312.58,2026-08-17,Pagado,https://example.com/comprobantes/466c451540.pdf,2026-09-04 10:30
+3a428fd941,2026-08-10 10:50,Casa Centro,Farmacia,"$ 61.861,81",,Pagado,https://example.com/comprobantes/3a428fd941.pdf,2026-09-04 14:18
+b24510eaad,2026-08-11 16:02,Casa Centro,Agua,32295.26,2026-08-20,Pagado,,2026-09-04 10:39
+8a72cc3fc5,2026-08-12 10:23,Casa Centro,Celulares,"$ 95.622,44",,Pagado,,2026-09-04 16:49
+f801196e6d,2026-08-15 13:09,Casa Centro,Seguro Auto,112610.27,,Pagado,,2026-09-04 16:57
+2f67c5b29b,2026-08-15 15:49,Casa Centro,Internet,60497.02,2026-08-22,Pagado,,2026-09-04 19:04
+cccf4994e0,2026-08-17 08:27,Casa Centro,Gas,111817.23,2026-08-30,Pagado,,2026-09-04 09:44
+a5bcda835f,2026-08-18 10:30,Lote Sur,LUZ,14085.31,2026-08-28,Pagado,https://example.com/comprobantes/a5bcda835f.pdf,2026-09-04 17:41
+f2ac5dd02d,2026-08-18 12:28,Departamento Norte,Agua,25258.61,2026-09-01,Pagado,,2026-09-04 16:05
+3d55bdf39e,2026-08-18 19:49,Departamento Norte,Luz,60563.06,2026-08-26,Pagado,https://example.com/comprobantes/3d55bdf39e.pdf,2026-09-04 20:13
+977c743895,2026-08-19 13:41,Lote Sur,Municipal - Cuota 9,19182.78,2026-09-03,Pagado,,2026-09-04 18:08
+5317acd7e9,2026-09-01 14:39,Casa Centro,Gas,43801.11,2026-09-09,Pagado,https://example.com/comprobantes/5317acd7e9.pdf,2026-10-03 13:12
+93bba31668,2026-09-04 13:32,Casa Centro,Farmacia,60913.86,,Pagado,https://example.com/comprobantes/93bba31668.pdf,2026-10-03 16:56
+ee10ecf6ae,2026-09-07 12:30,Departamento Norte,Luz,45580.77,2026-09-20,Pagado,,2026-10-03 13:26
+11f87ae6de,2026-09-08 08:07,Lote Sur,Municipal - Cuota 10,19026.01,2026-09-17,Pagado,https://example.com/comprobantes/11f87ae6de.pdf,2026-10-03 13:40
+b0b2adffa6,2026-09-10 12:43,Casa Centro,Celulares,101417.79,,Pagado,https://example.com/comprobantes/b0b2adffa6.pdf,2026-10-03 11:33
+5c45cdb96b,2026-09-12 10:03,Casa Centro,Gimnasio,70385.11,,Pagado,https://example.com/comprobantes/5c45cdb96b.pdf,2026-10-03 17:40
+035f71dcc4,2026-09-13 10:45,Casa Centro,Internet,63023.16,2026-09-24,Pagado,https://example.com/comprobantes/035f71dcc4.pdf,2026-10-03 10:13
+f44cd7e6f7,2026-09-15 11:01,Lote Sur,Luz,14665.21,2026-09-20,Pagado,,2026-10-03 13:26
+bace40924a,2026-09-15 19:26,Casa Centro,Municipal - Cuota 10,42512.19,2026-09-27,Pagado,,2026-10-03 18:38
+61d5108bc0,2026-09-15 19:36,Departamento Norte,Gas,29567.68,2026-09-22,Pagado,https://example.com/comprobantes/61d5108bc0.pdf,2026-10-03 18:19
+e9ebc095f5,2026-09-16 14:21,Casa Centro,Seguro Auto,118805.61,,Pagado,https://example.com/comprobantes/e9ebc095f5.pdf,2026-10-03 17:39
+2ea0c69223,2026-09-17 11:49,Casa Centro,Pilates,61399.15,,Pagado,,2026-10-03 14:52
+f9165e55b5,2026-09-18 21:28,Casa Centro,Cable,49035.66,2026-10-03,Pagado,https://example.com/comprobantes/f9165e55b5.pdf,2026-10-03 09:58
+71ec1b55dd,2026-09-19 18:09,Casa Centro,Luz,"$ 93.898,18",2026-10-03,Pagado,https://example.com/comprobantes/71ec1b55dd.pdf,2026-10-03 19:35
+1eea3973ff,2026-10-02 14:56,Casa Centro,Seguro Auto,138869.28,,Pagado,https://example.com/comprobantes/1eea3973ff.pdf,2026-11-05 09:11
+9974fa65ce,2026-10-03 13:31,Departamento Norte,Agua,26600.04,2026-10-09,Pagado,,2026-11-05 15:18
+5d7986f498,2026-10-04 11:58,Departamento Norte,Luz,55761.64,2026-10-17,Pagado,,2026-11-05 14:24
+1cc8b62c18,2026-10-07 10:05,Casa Centro,Cable,"$ 53.427,58",2026-10-18,Pagado,https://example.com/comprobantes/1cc8b62c18.pdf,2026-11-05 10:02
+d8254338df,2026-10-07 10:42,Casa Centro,Agua,35338.32,,Pagado,,2026-11-05 17:49
+1f677f7c73,2026-10-07 13:12,Lote Sur,Municipal - Cuota 11,20269.9,2026-10-21,Pagado,https://example.com/comprobantes/1f677f7c73.pdf,2026-11-05 18:37
+c394009191,2026-10-08 16:36,Casa Centro,Municipal - Cuota 11,43580.83,2026-10-14,Pagado,https://example.com/comprobantes/c394009191.pdf,2026-11-05 17:00
+9aaaab5830,2026-10-13 13:30,Casa Centro,Farmacia,57465.04,,Pagado,,2026-11-05 16:06
+2753b3618b,2026-10-13 17:43,Casa Centro,Pilates,63348.05,,Pagado,https://example.com/comprobantes/2753b3618b.pdf,2026-11-05 17:49
+79cd6c78dd,2026-10-14 11:54,Departamento Norte,RENTAS - CUOTA 6,81276.51,2026-10-20,Pagado,,2026-11-05 19:06
+7fa97ef131,2026-10-15 11:18,Casa Centro,Celulares,97091.59,,Pagado,https://example.com/comprobantes/7fa97ef131.pdf,2026-11-05 17:01
+074dffc9aa,2026-10-15 17:33,Casa Centro,Gas,45111.41,2026-10-25,Pagado,,2026-11-05 20:14
+f1a0dcec7d,2026-10-16 15:14,Casa Centro, gimnasio  ,64.211,,Pagado,https://example.com/comprobantes/f1a0dcec7d.pdf,2026-11-05 19:01
+1f5074ac13,2026-10-17 11:26,Departamento Norte,Gas,31922.4,2026-10-23,Pagado,https://example.com/comprobantes/1f5074ac13.pdf,2026-11-05 13:35
+0b40c56cf6,2026-10-17 17:03,Casa Centro,Internet,66177.69,2026-10-29,Pagado,https://example.com/comprobantes/0b40c56cf6.pdf,2026-11-05 18:13
+6665125d2e,2026-10-17 18:43,Lote Sur,Luz,14737.68,2026-10-23,Pagado,,2026-11-05 11:04
+13ea8104ad,2026-10-18 19:48,Casa Centro,LUZ,94071.84,2026-10-24,Pagado,https://example.com/comprobantes/13ea8104ad.pdf,2026-11-05 20:23
+2576658707,2026-11-02 16:12,Casa Centro,Gimnasio,72137.6,,Pendiente,,2026-12-05 15:26
+d24455d60e,2026-11-03 18:13,Casa Centro,Pilates,57178.26,,Vencido,,2026-12-05 12:25
+4c0c2b03e4,2026-11-03 21:54,Departamento Norte,Gas,36375.3,2026-11-16,Pendiente,,2026-12-05 20:05
+9d2aa814da,2026-11-04 19:43,Departamento Norte,Luz,55430.09,2026-11-12,Pendiente,,2026-12-05 19:54
+8ca89ea4df,2026-11-05 08:16,Casa Centro,Seguro Auto,121633.75,,Pendiente,,2026-12-05 16:50
+d3cc0b200d,2026-11-05 11:01,Casa Centro,Celulares,94461.3,,Pagado,https://example.com/comprobantes/d3cc0b200d.pdf,2026-12-05 09:12
+b0e90f4137,2026-11-08 11:15,Casa Centro,Internet,"$ 58.392,30",2026-11-23,Pagado,https://example.com/comprobantes/b0e90f4137.pdf,2026-12-05 14:02
+63b739a28a,2026-11-10 19:10,Casa Centro,Luz,93056.99,2026-11-22,Pendiente,,2026-12-05 19:35
+0596867676,2026-11-14 17:32,Casa Centro,Municipal - Cuota 12,42383.72,2026-11-25,Vencido,,2026-12-05 18:06
+ef4497734d,2026-11-16 11:42,Casa Centro,Farmacia,57835.02,,Vencido,,2026-12-05 15:59
+c3abeb5f49,2026-11-18 13:12,Lote Sur,Municipal - Cuota 12,20504.1,2026-11-29,Vencido,,2026-12-05 17:55
+e4c3e3c148,2026-11-19 08:08,Casa Centro,Cable,51960.94,2026-11-29,Pagado,,2026-12-05 15:22
+356d56cfd5,2026-11-19 09:37,Lote Sur, luz  ,16097.5,2026-11-29,Vencido,,2026-12-05 17:51
+436431cbbe,2026-11-19 15:30,Casa Centro,Gas,51685.02,2026-12-02,Pagado,https://example.com/comprobantes/436431cbbe.pdf,2026-12-05 13:20

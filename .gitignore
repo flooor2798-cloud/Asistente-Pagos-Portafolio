@@ -8,6 +8,17 @@ propiedades.json
 powerbi/**/.pbi/cache.abf
 powerbi/**/.pbi/localSettings.json
 
+# ETL / PostgreSQL: datos reales y copias de la base, solo en la PC
+# (la regla .env de arriba ya cubre etl/.env con la conexión)
+etl/datos_reales/*
+!etl/datos_reales/LEEME.md
+*.csv
+!etl/datos_ejemplo/*.csv
+*.xlsx
+*.dump
+*.backup
+etl/backups/
+
 # Python
 __pycache__/
 *.pyc

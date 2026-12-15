@@ -14,7 +14,7 @@ const HOJA_MES = 'Gastos_Mes_Actual';
 const HOJA_HISTORICO = 'Registro_Historico';
 const HOJA_RESUMEN = 'Resumen';
 
-const PROPIEDADES = ['Casa', 'Terreno']; // Las activas de propiedades.json (editá esta lista si cambian)
+const PROPIEDADES = ['Casa Centro', 'Departamento Norte', 'Lote Sur']; // Las activas de propiedades.json (editá esta lista si cambian)
 const ESTADOS = ['Pendiente', 'Pagado', 'Vencido']; // Igual que EstadoPago en database.py
 
 const FORMATO_MONEDA = '"$ "#,##0.00';
