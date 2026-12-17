@@ -1,0 +1,9 @@
+ID_Transaccion,Fecha_Carga,Propiedad,Servicio/Gasto,Monto,Vencimiento,Estado,URL_Comprobante,Fecha_Cierre
+aaaaaaaaa1,2025-01-10 10:00,  casa centro ,Luz,"$ 15.000,50",2025-01-20,pagado,,2025-01-15 09:00
+xyz,2025-01-10 10:00,Casa Centro,Luz,1000,,Pagado,,
+bbbbbbbbb2,2025-01-10 10:00,Casa Centro,Gas,abc,,Pendiente,,
+ccccccccc3,2025-01-10 10:00,Casa Centro,Agua,-500,,Pendiente,,
+ddddddddd4,2025-02-30 10:00,Casa Centro,Cable,2000,,Pendiente,,
+eeeeeeeee5,2025-01-10 10:00,Casa Centro,Pilates,25000,,Cancelado,,
+fffffffff6,2019-05-01 10:00,Lote Sur,Municipal - Cuota 2,8000,,Pagado,,
+aaaaaaaaa1,2025-01-10 10:00,Casa Centro,Luz,15000,,Pagado,,
